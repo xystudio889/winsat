@@ -27,13 +27,7 @@
 
 ## 安装
 
-1. 从 [Release](https://github.com/xystudio889/winsat/releases) 下载binaries安装包
-2. 解压后右键点击cer文件，点击安装
-3. 选择存储位置为“本地计算机”，点击“将所有的证书都放入下列存储”
-4. 点击“下一步”，选择路径为“受信任的根证书颁发机构”
-5. 点击“确定”，点击“下一步”完成。
-
-> 你可以阅览 [video.mp4](./video.mp4) 来可视化安装。
+1. 从 [Microsoft Store](https://www.microsoft.com/store/apps/9NCLTD4K6VQ5) 下载应用
 
 > 如果有操作被杀毒软件拦截，请添加白名单
 

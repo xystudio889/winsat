@@ -37,7 +37,7 @@
             Height="48"
         >
             <TitleBar.IconSource>
-                <FontIconSource Glyph="&#xE770;" />
+                <ImageIconSource ImageSource="/Assets/AppIcon.ico" />
             </TitleBar.IconSource>
         </TitleBar>
 

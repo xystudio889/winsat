@@ -361,7 +361,7 @@
     <value>Use system setting</value>
   </data>
   <data name="Title.Title" xml:space="preserve">
-    <value>Windows Experience Index</value>
+    <value>XyStudio Benchmark</value>
   </data>
   <data name="Visualized.Text" xml:space="preserve">
     <value>Visualized</value>

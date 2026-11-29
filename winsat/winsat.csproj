@@ -14,6 +14,8 @@
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
         <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+
+		<AppxDefaultResourceQualifiers>Language=en-US;zh-CN</AppxDefaultResourceQualifiers>
     </PropertyGroup>
 
     <ItemGroup>
@@ -109,8 +111,8 @@
 
     <!-- Publish Properties -->
     <PropertyGroup>
-        <Version>2.2.0</Version>
-        <AssemblyVersion>$(Version).912</AssemblyVersion>
+        <Version>2.2.1</Version>
+        <AssemblyVersion>$(Version).0</AssemblyVersion>
         <AssemblyFileVersion>$(AssemblyVersion)</AssemblyFileVersion>
         <PublishReadyToRun Condition="'$(Configuration)' == 'Debug'">False</PublishReadyToRun>
         <PublishReadyToRun Condition="'$(Configuration)' != 'Debug'">True</PublishReadyToRun>
@@ -124,6 +126,7 @@
         <AppxBundle>Always</AppxBundle>
         <AppxBundlePlatforms>x64</AppxBundlePlatforms>
         <HoursBetweenUpdateChecks>0</HoursBetweenUpdateChecks>
+        <AppxSymbolPackageEnabled>True</AppxSymbolPackageEnabled>
     </PropertyGroup>
     <!--
         parser\ 里的 parser.dll / xml_parser.pyd 是用 x64 的 CPython 3.14 编的，

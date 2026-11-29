@@ -361,7 +361,7 @@
     <value>使用系统设置</value>
   </data>
   <data name="Title.Title" xml:space="preserve">
-    <value>Windows 体验指数</value>
+    <value>XyStudio Benchmark</value>
   </data>
   <data name="Visualized.Text" xml:space="preserve">
     <value>可视化</value>

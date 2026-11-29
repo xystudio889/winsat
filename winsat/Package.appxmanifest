@@ -12,12 +12,12 @@
   <Identity
     Name="XyStudio.WinUI3WinSAT"
     Publisher="CN=43B78B9F-0ED7-4A42-9298-A396CBFF14EA"
-    Version="2.2.0.0" />
+    Version="2.2.1.0" />
 
   <mp:PhoneIdentity PhoneProductId="cc81d907-e565-4fa6-a4ea-687ff8c529a5" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
 
   <Properties>
-    <DisplayName>XyStudio Windows Experience Index</DisplayName>
+    <DisplayName>XyStudio Benchmark</DisplayName>
     <PublisherDisplayName>XyStudio</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
     <uap10:PackageIntegrity>
@@ -30,17 +30,18 @@
     <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26226.0" />
   </Dependencies>
 
-  <Resources>
-    <Resource Language="x-generate"/>
-  </Resources>
+	<Resources>
+		<Resource Language="zh-CN" />
+		<Resource Language="en-US" />
+	</Resources>
 
   <Applications>
     <Application Id="App"
       Executable="$targetnametoken$.exe"
       EntryPoint="$targetentrypoint$">
       <uap:VisualElements
-        DisplayName="XyStudio Windows Experience Index"
-        Description="XyStudio Windows Experience Index: A Windows benchmarking tool made with WinUI 3."
+        DisplayName="XyStudio Benchmark"
+        Description="XyStudio Benchmark: A Windows benchmarking tool by winSAT, made with WinUI 3."
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png">

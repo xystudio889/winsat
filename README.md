@@ -26,13 +26,7 @@ A recreation of the old Windows benchmarking tool, written with WinUI 3.
 
 ## Installation
 
-1. Download the binaries package from [Release](https://github.com/xystudio889/winsat/releases)
-2. After extracting, right-click the cer file and click Install.
-3. Select "Local Machine" as the storage location, then click "Place all certificates in the following store".
-4. Click "Next", then select "Trusted Root Certification Authorities" as the store.
-5. Click "OK", then click "Next" to finish.
-
-> You can view [video.mp4](./video.mp4) for a visual guide to the installation.
+1. Downlosd from [Microsoft Store](https://www.microsoft.com/store/apps/9NCLTD4K6VQ5)
 
 > If any operations are blocked by antivirus software, please add them to the whitelist
 

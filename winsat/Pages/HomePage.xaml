@@ -57,8 +57,8 @@
             -->
             <Grid>
                 <Grid.ColumnDefinitions>
-                    <!-- ① 组件：固定 128px -->
-                    <ColumnDefinition Width="128" />
+                    <!-- ① 组件：固定 196px -->
+                    <ColumnDefinition Width="196" />
                     <!-- ② 评分的项目：除去其它列之后剩下的全部空间 -->
                     <ColumnDefinition Width="*" />
                     <!-- ③ 子分数：真实大小 -->

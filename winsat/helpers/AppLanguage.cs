@@ -1,10 +1,8 @@
 using System;
+using System.Diagnostics;
 using System.Globalization;
-using System.IO;
 using System.Reflection;
-using System.Threading.Tasks;
 using Microsoft.UI.Xaml;
-using Microsoft.Windows.AppLifecycle;
 using Windows.Globalization;
 using Windows.System.UserProfile;
 
@@ -14,13 +12,15 @@ namespace winsat.helpers
     /// 应用显示语言的读写与应用。语言必须在任何资源加载之前生效，
     /// 因此 <see cref="ApplySavedLanguage"/> 要在 <c>App</c> 构造函数中先于 InitializeComponent 调用。
     /// </summary>
+    ///
+
     internal static class AppLanguage
     {
-        /// <summary>简体中文对应的符号文件语言标记。</summary>
-        public const string ChineseSymbolLanguage = "zh-Hans-CN";
+       public static readonly string preferred = AppSettings.Language == AppSettings.SystemLanguage
+                ? GetSystemLanguage()
+                : AppSettings.Language;
 
-        /// <summary>英文对应的符号文件语言标记。</summary>
-        public const string EnglishSymbolLanguage = "en-US";
+        public static readonly string preferredSplitDash = SplitDash(preferred);
 
         /// <summary>把已保存的语言设置应用到应用（<see cref="AppSettings.SystemLanguage"/> 表示跟随系统）。</summary>
         public static void ApplySavedLanguage()
@@ -46,6 +46,17 @@ namespace winsat.helpers
             ApplyUnpackagedOverride(overrideValue);
         }
 
+        private static string SplitDash(string value)
+        {
+            string[] parts = value.Split('-');
+
+            string result = parts.Length > 1
+                ? $"{parts[0]}-{parts[^1]}"
+                : value;
+            return result;
+        }
+
+
         /// <summary>
         /// 当前界面语言对应的符号文件语言（<see cref="ChineseSymbolLanguage"/> 或 <see cref="EnglishSymbolLanguage"/>）。
         /// </summary>
@@ -53,21 +64,15 @@ namespace winsat.helpers
         {
             get
             {
-                string preferred = AppSettings.Language == AppSettings.SystemLanguage
-                    ? GetSystemLanguage()
-                    : AppSettings.Language;
-
-                string mapped = preferred.StartsWith("zh", StringComparison.OrdinalIgnoreCase)
-                    ? ChineseSymbolLanguage
-                    : EnglishSymbolLanguage;
+                string mapped = preferredSplitDash;
 
                 if (File.Exists(GetSymbolPath(mapped)))
                 {
                     return mapped;
                 }
 
-                // 缺少对应符号文件时退回另一种，避免友好视图直接不可用。
-                string fallback = mapped == ChineseSymbolLanguage ? EnglishSymbolLanguage : ChineseSymbolLanguage;
+                // 缺少对应符号文件时退回英语，避免友好视图直接不可用。
+                string fallback = "en-US";
                 return File.Exists(GetSymbolPath(fallback)) ? fallback : mapped;
             }
         }

@@ -1,11 +1,8 @@
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
 using Microsoft.UI.Xaml.Media;
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-using System.Threading.Tasks;
+using Microsoft.Windows.ApplicationModel.Resources;
+using System.Diagnostics;
 using Windows.ApplicationModel.DataTransfer;
 using Windows.Storage;
 using Windows.System;
@@ -28,10 +25,20 @@ public sealed partial class SettingsPage : Page
     /// <summary>初始化期间为 true，用于阻止 ComboBox 的 SelectionChanged 回写设置。</summary>
     private bool _isInitializing;
 
+    static ResourceManager dialogManager = new ResourceManager();
+    static ResourceContext forcedLanguageContext = dialogManager.CreateResourceContext();
+
+    ResourceMap resourceMap;
+
     public SettingsPage()
     {
         InitializeComponent();
         InitializeSettings();
+
+        if (!(WindowsVersion.isWin11))
+        {
+            HideMica();
+        }
     }
 
     public string Version
@@ -62,8 +69,18 @@ public sealed partial class SettingsPage : Page
 
             languageSelector.SelectedIndex = AppSettings.Language switch
             {
-                AppSettings.ChineseLanguage => 1,
-                AppSettings.EnglishLanguage => 2,
+                AppSettings.ArabicLanguage => 1,
+                AppSettings.GermanLanguage => 2,
+                AppSettings.EnglishLanguage => 3,
+                AppSettings.SpanishLanguage => 4,
+                AppSettings.FrenchLanguage => 5,
+                AppSettings.JapaneseLanguage => 6,
+                AppSettings.KoreanLanguage => 7,
+                AppSettings.PortugueseBrazilLanguage => 8,
+                AppSettings.RussianLanguage => 9,
+                AppSettings.TurkishLanguage => 10,
+                AppSettings.ChineseLanguage => 11,
+                AppSettings.TradtionalChineseLanguage => 12,
                 AppSettings.SystemLanguage => 0,
                 _ => 0
             };
@@ -136,6 +153,18 @@ public sealed partial class SettingsPage : Page
         }
 
         AppSettings.Language = language;
+
+        if (language == "Default")
+        {
+            language = AppLanguage.preferredSplitDash;
+        }
+
+        // 2. 将语言强制指定为你想要的语言 (例如 "en-US" 或 "ja-JP")
+        forcedLanguageContext.QualifierValues["Language"] = language;
+
+        // 3. 获取资源子树 (通常是 "Resources")
+        resourceMap = dialogManager.MainResourceMap.GetSubtree("Resources");
+
         await PromptRestartAsync();
     }
 
@@ -178,16 +207,48 @@ public sealed partial class SettingsPage : Page
         ElementSoundPlayer.SpatialAudioMode = spatialSoundToggle.IsOn ? ElementSpatialAudioMode.On : ElementSpatialAudioMode.Off;
     }
 
+    private string GetDialogLanguage(string resource)
+    {
+        return (resourceMap is null) ? Loader.GetString(resource) : resourceMap.GetValue(resource, forcedLanguageContext).ValueAsString;
+    }
+
+    private void HideMica()
+    {
+        foreach (var obj in backgroundSelector.Items)
+        {
+            if (obj is ComboBoxItem item &&
+                item.Tag is string tag &&
+                (tag.Contains("Mica")))
+            {
+                item.Visibility = Visibility.Collapsed;   // 隐藏
+            }
+        }
+
+        if (backgroundSelector.SelectedItem is ComboBoxItem selectedItem)
+        {
+            string? tagValue = selectedItem.Tag?.ToString();
+
+            if (tagValue is null)
+            {
+                return;
+            }
+            if (tagValue.Contains("Mica"))
+            {
+                backgroundSelector.SelectedIndex += 2; // Mica -> Arcylic; MicaAlt -> ArcylicThin
+            }
+        }
+    }
+
     /// <summary>语言需要重启后才会生效，询问用户是否立即重启。</summary>
     private async Task PromptRestartAsync()
     {
         ContentDialogResult result = await new ContentDialog
         {
             XamlRoot = XamlRoot,
-            Title = Loader.GetString("RestartRequiredTitle"),
-            Content = Loader.GetString("RestartRequiredText"),
-            PrimaryButtonText = Loader.GetString("RestartNow"),
-            CloseButtonText = Loader.GetString("RestartLater"),
+            Title = GetDialogLanguage("RestartRequiredTitle"),
+            Content = GetDialogLanguage("RestartRequiredText"),
+            PrimaryButtonText = GetDialogLanguage("RestartNow"),
+            CloseButtonText = GetDialogLanguage("RestartLater"),
             DefaultButton = ContentDialogButton.Primary,
             // 对话框不继承窗口内容主题，需显式跟随软件主题
             RequestedTheme = AppTheme.CurrentElementTheme,

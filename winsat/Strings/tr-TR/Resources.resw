@@ -1,0 +1,626 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="metadata">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" />
+							</xsd:sequence>
+							<xsd:attribute name="name" use="required" type="xsd:string" />
+							<xsd:attribute name="type" type="xsd:string" />
+							<xsd:attribute name="mimetype" type="xsd:string" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="assembly">
+						<xsd:complexType>
+							<xsd:attribute name="alias" type="xsd:string" />
+							<xsd:attribute name="name" type="xsd:string" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="About.Text" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+	<data name="AppTheme.Description" xml:space="preserve">
+    <value>Yazılımın tema görünümünü ayarlayın.</value>
+  </data>
+	<data name="AppTheme.Header" xml:space="preserve">
+    <value>Yazılım teması</value>
+  </data>
+	<data name="BaseScore.Text" xml:space="preserve">
+    <value>Temel puan</value>
+  </data>
+	<data name="CalcPerSecond.Text" xml:space="preserve">
+    <value>Saniye başına hesaplama sayısı</value>
+  </data>
+	<data name="CloneCommandCopied" xml:space="preserve">
+    <value>Kopyalama komutu panoya kopyalandı.</value>
+  </data>
+	<data name="CloneRepoHeader.Header" xml:space="preserve">
+    <value>Depoyu kopyala</value>
+  </data>
+	<data name="Close" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+	<data name="Component.Text" xml:space="preserve">
+    <value>Bileşen</value>
+  </data>
+	<data name="CopiedTitle" xml:space="preserve">
+    <value>Kopyalandı</value>
+  </data>
+	<data name="Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+	<data name="CopyAndClose" xml:space="preserve">
+    <value>Kopyala ve kapat</value>
+  </data>
+	<data name="DarkTheme.Content" xml:space="preserve">
+    <value>Koyu</value>
+  </data>
+	<data name="Delete.Text" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+	<data name="DeleteCanceled" xml:space="preserve">
+    <value>Kullanıcı seçimi iptal etti.</value>
+  </data>
+	<data name="DeleteConfirmButton.Content" xml:space="preserve">
+    <value>Evet, silmeyi onaylıyorum.</value>
+  </data>
+	<data name="DeleteConfirmText.Text" xml:space="preserve">
+    <value>Bu yapılandırma dosyası silinsin mi? Bu işlem geri alınamaz!</value>
+  </data>
+	<data name="DependenciesHeader.Header" xml:space="preserve">
+    <value>Bağımlılıklar</value>
+  </data>
+	<data name="DesktopGraphics.Text" xml:space="preserve">
+    <value>Masaüstü grafik performansı</value>
+  </data>
+	<data name="Dev" xml:space="preserve">
+    <value>Geliştirme</value>
+  </data>
+	<data name="DirectoryNotFoundContent" xml:space="preserve">
+    <value>Analiz klasörü bulunamadı: {0}</value>
+  </data>
+	<data name="DirectoryNotFoundTitle" xml:space="preserve">
+    <value>Dizin bulunamadı</value>
+  </data>
+	<data name="DiskTransferRate.Text" xml:space="preserve">
+    <value>Disk veri aktarım hızı</value>
+  </data>
+	<data name="ErrorDialogTitle" xml:space="preserve">
+    <value>Bir hata oluştu</value>
+  </data>
+	<data name="FileNotExist" xml:space="preserve">
+    <value>Dosya yok</value>
+  </data>
+	<data name="GamingGraphics.Text" xml:space="preserve">
+    <value>Oyun grafikleri:</value>
+  </data>
+	<data name="GamingGraphicsDesc.Text" xml:space="preserve">
+    <value>3B iş ve oyun grafik performansı</value>
+  </data>
+	<data name="GetScore" xml:space="preserve">
+    <value>Bu bilgisayarı puanla</value>
+  </data>
+	<data name="Graphics.Text" xml:space="preserve">
+    <value>Grafikler:</value>
+  </data>
+	<data name="HardwareChangedText" xml:space="preserve">
+    <value>Windows Deneyim Dizini'nin yenilenmesi istendi.</value>
+  </data>
+	<data name="HardwareChangedTitle" xml:space="preserve">
+    <value>Yeni donanım algılandı</value>
+  </data>
+	<data name="Home.Content" xml:space="preserve">
+    <value>Ana sayfa</value>
+  </data>
+	<data name="HomeDesc.Text" xml:space="preserve">
+    <value>Windows Deneyim Dizini, ana sistem bileşenlerini 1,0 ile 9,9 arasında değişen puanlarla değerlendirebilir.</value>
+  </data>
+	<data name="HomeTitle.Text" xml:space="preserve">
+    <value>Bu bilgisayarı puanlamak ve performansı artırmak için</value>
+  </data>
+	<data name="LastUpdateTime" xml:space="preserve">
+    <value>Son güncelleme: {0}</value>
+  </data>
+	<data name="LatestFileWarning.Text" xml:space="preserve">
+    <value>Bu dosya en son sürüm olduğu için silemezsiniz.</value>
+  </data>
+	<data name="LatestScore.Text" xml:space="preserve">
+    <value>Puanınız güncel.</value>
+  </data>
+	<data name="License.Content" xml:space="preserve">
+    <value>Lisans</value>
+  </data>
+	<data name="LicenseReadFailed" xml:space="preserve">
+    <value>Lisans dosyası okunamadı.</value>
+  </data>
+	<data name="LightTheme.Content" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+	<data name="LoadFileErrorTitle.Title" xml:space="preserve">
+    <value>Yüklenirken hata oluştu</value>
+  </data>
+	<data name="Loading.Text" xml:space="preserve">
+    <value>Yükleniyor</value>
+  </data>
+	<data name="LoadSymbolErrorTitle.Title" xml:space="preserve">
+    <value>Semboller yüklenirken hata oluştu</value>
+  </data>
+	<data name="MemoryOps.Text" xml:space="preserve">
+    <value>Saniye başına bellek işlemi</value>
+  </data>
+	<data name="MemoryRAM.Text" xml:space="preserve">
+    <value>Bellek (RAM):</value>
+  </data>
+	<data name="MitLicenseTitle" xml:space="preserve">
+    <value>MIT Lisansı</value>
+  </data>
+	<data name="NavigationLeft.Content" xml:space="preserve">
+    <value>Sol</value>
+  </data>
+	<data name="NavigationLocation.Description" xml:space="preserve">
+    <value>Gezinme çubuğunun nerede gösterileceğini seçin.</value>
+  </data>
+	<data name="NavigationLocation.Header" xml:space="preserve">
+    <value>Gezinme çubuğu konumu</value>
+  </data>
+	<data name="NavigationTop.Content" xml:space="preserve">
+    <value>Üst</value>
+  </data>
+	<data name="NoScored" xml:space="preserve">
+    <value>(Değerlendirilmedi)</value>
+  </data>
+	<data name="NoScoredXAML.Text" xml:space="preserve">
+    <value>(Değerlendirilmedi)</value>
+  </data>
+	<data name="NotGetTip" xml:space="preserve">
+    <value>Windows Deneyim Dizini henüz ayarlanmadı.</value>
+  </data>
+	<data name="OK" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+	<data name="ParserMissing" xml:space="preserve">
+    <value>Ayrıştırıcı eksik olduğundan kolay görünüm yüklenemiyor.</value>
+  </data>
+	<data name="PermissionDeniedContent" xml:space="preserve">
+    <value>Klasör okunamadı. Lütfen uygulamayı yönetici olarak çalıştırın.</value>
+  </data>
+	<data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Yetersiz izin</value>
+  </data>
+	<data name="Personalization.Text" xml:space="preserve">
+    <value>Kişiselleştirme ve davranış</value>
+  </data>
+	<data name="PrimaryDisk.Text" xml:space="preserve">
+    <value>Birincil sabit disk:</value>
+  </data>
+	<data name="Processor.Text" xml:space="preserve">
+    <value>İşlemci:</value>
+  </data>
+	<data name="ProductInfo.Description" xml:space="preserve">
+    <value>© 2026 xystudio. Tüm hakları saklıdır.</value>
+  </data>
+	<data name="ProductInfo.Header" xml:space="preserve">
+    <value>Windows Deneyim Dizini</value>
+  </data>
+	<data name="Refresh" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+	<data name="RefreshComplete.Text" xml:space="preserve">
+    <value>Yenileme tamamlandı!</value>
+  </data>
+	<data name="RefreshXAML.Content" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+	<data name="ReloadAssessment.Content" xml:space="preserve">
+    <value>Değerlendirmeyi yeniden yükle</value>
+  </data>
+	<data name="RerunAssessment.Content" xml:space="preserve">
+    <value>Değerlendirmeyi yeniden çalıştır</value>
+  </data>
+	<data name="RestartLater" xml:space="preserve">
+    <value>Daha sonra</value>
+  </data>
+	<data name="RestartNow" xml:space="preserve">
+    <value>Şimdi yeniden başlat</value>
+  </data>
+	<data name="RestartRequiredText" xml:space="preserve">
+    <value>Yeni dil, uygulama yeniden başlatıldıktan sonra etkinleşir.</value>
+  </data>
+	<data name="RestartRequiredTitle" xml:space="preserve">
+    <value>Yeniden başlatma gerekiyor</value>
+  </data>
+	<data name="ScoredItems.Text" xml:space="preserve">
+    <value>Değerlendirilen öğe</value>
+  </data>
+	<data name="SelectFilePlaceholder.PlaceholderText" xml:space="preserve">
+    <value>Önizlemek için bir dosya seçin</value>
+  </data>
+	<data name="SelectScoreFile.Text" xml:space="preserve">
+    <value>Bir karşılaştırma testi dosyası seçin:</value>
+  </data>
+	<data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+	<data name="SourceCode.Text" xml:space="preserve">
+    <value>Kaynak kodu</value>
+  </data>
+	<data name="SourceCodeHeader.Header" xml:space="preserve">
+    <value>Kaynak kodu</value>
+  </data>
+	<data name="SubScore.Text" xml:space="preserve">
+    <value>Alt puan</value>
+  </data>
+	<data name="subScoreTip.Text" xml:space="preserve">
+    <value>En düşük alt puan tarafından belirlenir</value>
+  </data>
+	<data name="SubmitBugHeader.Header" xml:space="preserve">
+    <value>Hata bildir</value>
+  </data>
+	<data name="SystemTheme.Content" xml:space="preserve">
+    <value>Sistem ayarını kullan</value>
+  </data>
+	<data name="Title.Title" xml:space="preserve">
+    <value>XyStudio Benchmark</value>
+  </data>
+	<data name="Visualized.Text" xml:space="preserve">
+    <value>Görselleştirildi</value>
+  </data>
+	<data name="Sound.Header" xml:space="preserve">
+    <value>Ses</value>
+  </data>
+	<data name="Sound.Description" xml:space="preserve">
+    <value>Denetimler sesli geri bildirim sağlar</value>
+  </data>
+	<data name="SpatialSound.Header" xml:space="preserve">
+    <value>Uzamsal sesi etkinleştir</value>
+  </data>
+	<data name="SpatialSound.Description" xml:space="preserve">
+    <value>Daha sürükleyici bir deneyim sunun.</value>
+  </data>
+	<data name="Background.Header" xml:space="preserve">
+    <value>Arka plan malzemesi</value>
+  </data>
+	<data name="Background.Description" xml:space="preserve">
+    <value>Göstermek istediğiniz uygulama arka plan malzemesini seçin.</value>
+  </data>
+	<data name="BackgroundNone.Content" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+	<data name="LoadFileErrorTitleCS" xml:space="preserve">
+    <value>Yüklenirken hata oluştu</value>
+  </data>
+	<data name="Working.Text" xml:space="preserve">
+    <value>Çalışıyor</value>
+  </data>
+	<data name="ExportSuccessBarTitle.Title" xml:space="preserve">
+    <value>Başarıyla dışa aktarıldı</value>
+  </data>
+	<data name="ExportSuccessBarTitle.Message" xml:space="preserve">
+    <value>Dışa aktarılan dosya şurada:</value>
+  </data>
+	<data name="ExportSuccessBarTitleCS" xml:space="preserve">
+    <value>Dışa aktarılan dosya şurada:</value>
+  </data>
+	<data name="OpenExportFileButton.Content" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+	<data name="ExportFileErrorXAML.Title" xml:space="preserve">
+    <value>Dışa aktarılırken hata oluştu, lütfen yeniden deneyin</value>
+  </data>
+	<data name="WSTExtDesc" xml:space="preserve">
+    <value>Windows Deneyim Dizini Dışa Aktarma Dosyası</value>
+  </data>
+	<data name="HTMLExtDesc" xml:space="preserve">
+    <value>HTML Belgesi</value>
+  </data>
+	<data name="PrevStep.Content" xml:space="preserve">
+    <value>Önceki</value>
+  </data>
+	<data name="ExportButton.Content" xml:space="preserve">
+    <value>Dışa aktar</value>
+  </data>
+	<data name="SelectExportFile.Text" xml:space="preserve">
+    <value>Dışa aktarma dosyasına eklenecek karşılaştırma testi dosyalarını seçin:</value>
+  </data>
+	<data name="SelectAllOptions.Content" xml:space="preserve">
+    <value>Tümünü seç</value>
+  </data>
+	<data name="NoFileSelected" xml:space="preserve">
+    <value>Lütfen en az bir karşılaştırma testi dosyası seçin.</value>
+  </data>
+	<data name="ExportWizardTitle" xml:space="preserve">
+    <value>Dışa aktarma sihirbazı</value>
+  </data>
+	<data name="ExportWSTTitle.Text" xml:space="preserve">
+    <value>Paket olarak dışa aktar</value>
+  </data>
+	<data name="ExportWSTDesc.Text" xml:space="preserve">
+    <value>Paket, karşılaştırma testi dosyası olarak içe aktarılabilir ancak
+okunması kolay değildir.
+Yalnızca gelişmiş analiz dosyalarının dışa aktarıldığını, özgün
+puanların aktarılmadığını unutmayın.</value>
+  </data>
+	<data name="ExportHTMLTitle.Text" xml:space="preserve">
+    <value>HTML olarak dışa aktar</value>
+  </data>
+	<data name="ExportHTMLDesc.Text" xml:space="preserve">
+    <value>HTML dosyaları bir tarayıcıda kolayca görüntülenebilir veya yazdırılabilir.
+Ancak bu dosyayı artık içe aktaramazsınız.</value>
+  </data>
+	<data name="EasyViewCheckbox.Content" xml:space="preserve">
+    <value>Basitleştirilmiş bir puan tablosu ekle</value>
+  </data>
+	<data name="ImportExport.Text" xml:space="preserve">
+    <value>İçe ve dışa aktarma</value>
+  </data>
+	<data name="ImportScore.Content" xml:space="preserve">
+    <value>Karşılaştırma testi dosyası içe aktar</value>
+  </data>
+	<data name="ExportScore.Content" xml:space="preserve">
+    <value>Karşılaştırma testi dosyası dışa aktar</value>
+  </data>
+	<data name="ExportWarningBarTitle.Title" xml:space="preserve">
+    <value>Bazı dosyalar atlandı</value>
+  </data>
+	<data name="ImportWizardTitle" xml:space="preserve">
+    <value>İçe aktarma sihirbazı</value>
+  </data>
+	<data name="ImportFileTip.Text" xml:space="preserve">
+    <value>İçe aktarılacak .wst dosyasını seçin:</value>
+  </data>
+	<data name="ImportPathBox.PlaceholderText" xml:space="preserve">
+    <value>.wst dosyasının yolu</value>
+  </data>
+	<data name="ImportStartButton.Content" xml:space="preserve">
+    <value>İçe aktar</value>
+  </data>
+	<data name="BrowseFileTip" xml:space="preserve">
+    <value>Gözat...</value>
+  </data>
+	<data name="ImportSuccessBarTitle.Title" xml:space="preserve">
+    <value>Başarıyla içe aktarıldı</value>
+  </data>
+	<data name="ImportWarningBarTitle.Title" xml:space="preserve">
+    <value>Bazı dosyalar atlandı</value>
+  </data>
+	<data name="ImportErrorBarTitle.Title" xml:space="preserve">
+    <value>İçe aktarma başarısız oldu</value>
+  </data>
+	<data name="ImportFileNotExist" xml:space="preserve">
+    <value>Dosya yok. Yolu denetleyip yeniden deneyin.</value>
+  </data>
+	<data name="ImportFileCorrupted" xml:space="preserve">
+    <value>Dosya bozuk veya geçerli bir .wst paketi değil.</value>
+  </data>
+	<data name="ImportPermissionDenied" xml:space="preserve">
+    <value>İzin reddedildi. Paket okunamıyor veya Scores klasörüne yazılamıyor.</value>
+  </data>
+	<data name="ImportNoFile" xml:space="preserve">
+    <value>Paket hiçbir dosya içermiyor.</value>
+  </data>
+	<data name="ImportDuplicateSkipped" xml:space="preserve">
+    <value>Aşağıdaki dosyalar mevcut puanlarla aynı olduğundan atlandı:</value>
+  </data>
+	<data name="ImportDuplicateReason" xml:space="preserve">
+    <value>{0} ({1} ile aynı)</value>
+  </data>
+	<data name="ExportCard.Header" xml:space="preserve">
+    <value>Sonucu içe veya dışa aktar</value>
+  </data>
+	<data name="ExportCard.Description" xml:space="preserve">
+    <value>Mühendisler için performans analizi yapmak veya sonuçları yedeklemek amacıyla kullanılabilir.</value>
+  </data>
+	<data name="Advanced.Description" xml:space="preserve">
+    <value>Bilgisayar performansının ayrıntılı analizi için ayrıntılı bilgileri görüntüleyin.</value>
+  </data>
+	<data name="Advanced.Header" xml:space="preserve">
+    <value>Gelişmiş bilgiler</value>
+  </data>
+	<data name="ExportWebReportTitle.Text" xml:space="preserve">
+    <value>Basitleştirilmiş web sayfası</value>
+  </data>
+	<data name="ExportWebReportDesc.Text" xml:space="preserve">
+    <value>Başlık, puan tablosu, görselleştirme ve kaynak kodu içeren, yazdırmaya uygun bir web sayfası oluşturur.
+Ancak bu dosyayı bir daha içe aktaramazsınız.</value>
+  </data>
+	<data name="WebReportPanelHint" xml:space="preserve">
+    <value>Sayfa .html olarak kaydedilir ve tarayıcınızda açılır; A4 yazdırma düzeni zaten dahildir.</value>
+  </data>
+	<data name="WebReportLaunchFailed" xml:space="preserve">
+    <value>Sayfa oluşturuldu ancak bir tarayıcıda açılamadı.</value>
+  </data>
+	<data name="WebReportHint" xml:space="preserve">
+    <value>Bu sayfayı yazdırmak için tarayıcıda Ctrl+P tuşlarına basın; yazdırma düzeni otomatik olarak uygulanır.</value>
+  </data>
+	<data name="PrintCard.Header" xml:space="preserve">
+    <value>Raporu yazdır</value>
+  </data>
+	<data name="PrintCard.Description" xml:space="preserve">
+    <value>Başlık, puan tablosu, görselleştirme ve kaynak koduyla A4 düzeni yazdırın; önizleme ve yazdırma, sistem yazdırma iletişim kutusu tarafından yönetilir.</value>
+  </data>
+	<data name="PrintButtonText.Text" xml:space="preserve">
+    <value>Yazdır</value>
+  </data>
+	<data name="PrintButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Değerlendirme raporunu yazdır</value>
+  </data>
+	<data name="PrintDialogTitle" xml:space="preserve">
+    <value>Raporu yazdır</value>
+  </data>
+	<data name="PrintSelectPrompt" xml:space="preserve">
+    <value>Yazdırılacak değerlendirme dosyasını seçin:</value>
+  </data>
+	<data name="PrintConfirm" xml:space="preserve">
+    <value>Yazdır</value>
+  </data>
+	<data name="PrintPreparing" xml:space="preserve">
+    <value>Sayfalar hazırlanıyor…</value>
+  </data>
+	<data name="PrintNoFile" xml:space="preserve">
+    <value>Kullanılabilir değerlendirme dosyası yok.</value>
+  </data>
+	<data name="PrintFailedTitle" xml:space="preserve">
+    <value>Yazdırılamadı</value>
+  </data>
+	<data name="PrintTaskName" xml:space="preserve">
+    <value>Windows Deneyim Dizini raporu</value>
+  </data>
+	<data name="PrintReportTitle" xml:space="preserve">
+    <value>Windows Deneyim Dizini raporu</value>
+  </data>
+	<data name="PrintReportSubtitle" xml:space="preserve">
+    <value>Dosya: {0}    Oluşturulma: {1}</value>
+  </data>
+	<data name="cs_Component" xml:space="preserve">
+    <value>Bileşen</value>
+  </data>
+	<data name="cs_ScoredItems" xml:space="preserve">
+    <value>Değerlendirilen öğe</value>
+  </data>
+	<data name="cs_SubScore" xml:space="preserve">
+    <value>Alt puan</value>
+  </data>
+	<data name="cs_BaseScore" xml:space="preserve">
+    <value>Temel puan</value>
+  </data>
+	<data name="cs_subScoreTip" xml:space="preserve">
+    <value>En düşük alt puan tarafından belirlenir</value>
+  </data>
+	<data name="cs_Processor" xml:space="preserve">
+    <value>İşlemci:</value>
+  </data>
+	<data name="cs_MemoryRAM" xml:space="preserve">
+    <value>Bellek (RAM):</value>
+  </data>
+	<data name="cs_Graphics" xml:space="preserve">
+    <value>Grafikler:</value>
+  </data>
+	<data name="cs_GamingGraphics" xml:space="preserve">
+    <value>Oyun grafikleri:</value>
+  </data>
+	<data name="cs_PrimaryDisk" xml:space="preserve">
+    <value>Birincil sabit disk:</value>
+  </data>
+	<data name="cs_DiskTransferRate" xml:space="preserve">
+    <value>Disk veri aktarım hızı</value>
+  </data>
+	<data name="cs_CalcPerSecond" xml:space="preserve">
+    <value>Saniye başına hesaplama sayısı</value>
+  </data>
+	<data name="cs_DesktopGraphics" xml:space="preserve">
+    <value>Masaüstü grafik performansı</value>
+  </data>
+	<data name="cs_MemoryOps" xml:space="preserve">
+    <value>Saniye başına bellek işlemi</value>
+  </data>
+	<data name="cs_GamingGraphicsDesc" xml:space="preserve">
+    <value>3B iş ve oyun grafik performansı</value>
+  </data>
+	<data name="MissingFormat" xml:space="preserve">
+    <value>'{0}' dosyası yok, atlandı</value>
+  </data>
+	<data name="FailedFormat" xml:space="preserve">
+    <value>wst paketi '{0}' yazılamadı: {1}</value>
+  </data>
+</root>

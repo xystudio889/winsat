@@ -21,8 +21,19 @@ namespace winsat.helpers
 
         // 显示语言
         public const string SystemLanguage = "Default";
-        public const string ChineseLanguage = "zh-CN";
+        public const string ArabicLanguage = "ar-SA";
         public const string EnglishLanguage = "en-US";
+        public const string FrenchLanguage = "fr-FR";
+        public const string GermanLanguage = "de-DE";
+        public const string JapaneseLanguage = "ja-JP";
+        public const string KoreanLanguage = "ko-KR";
+        public const string PortugueseBrazilLanguage = "pt-br";
+        public const string RussianLanguage = "ru-RU";
+        public const string SpanishLanguage = "es-ES";
+        public const string TurkishLanguage = "tr-TR";
+        public const string ChineseLanguage = "zh-CN";
+
+        public const string TradtionalChineseLanguage = "zh-TW";
 
         // 背景材质
         public const string Mica = "Mica";
@@ -41,6 +52,8 @@ namespace winsat.helpers
         private const string SoundKey = "Sound";
         private const string SpatialSoundKey = "SpatialSound";
         private const string BackgroundKey = "Background";
+
+        private const string LastRunIsWin11Key = "LastRunIsWin11";
 
         private static readonly Dictionary<string, string> FallbackValues = new();
         private static readonly Dictionary<string, bool> FallbackBoolValues = new();
@@ -86,6 +99,13 @@ namespace winsat.helpers
         {
             get => GetBool(SpatialSoundKey, EnableSpatialSound);
             set => SetBool(SpatialSoundKey, value);
+        }
+
+        /// <summary>上次运行是否是 windows 11</summary>
+        public static bool LastRunIsWin11
+        {
+            get => GetBool(LastRunIsWin11Key, false);
+            set => SetBool(LastRunIsWin11Key, value);
         }
 
         private static bool GetBool(string key, bool defaultValue)

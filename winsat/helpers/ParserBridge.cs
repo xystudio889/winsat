@@ -47,8 +47,7 @@ namespace winsat.helpers
         {
             get
             {
-                string nested = Path.Combine(parserDir, "Symbols");
-                return Directory.Exists(nested) ? nested : Path.Combine(installDir, "Symbols");
+                return Path.Combine(installDir, "Symbols");
             }
         }
 

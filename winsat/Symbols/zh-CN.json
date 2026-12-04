@@ -41,7 +41,7 @@
   "$S1": "spacing",
   "DWM 运行命令": "//DWMAssessment/Results/CmdLine/text()",
   "$运行时间": "//DWMAssessment/AssessmentRunTime/Description/text()",
-  "$S2": "spacing", 
+  "$S2": "spacing",
   "Direct 3D Batch (DX9) 运行命令": "//D3DAssessment[DXVersion=\"9\"][@AssessmentName=\"Batch\"]/Results/CmdLine/text()",
   "$$运行时间": "//D3DAssessment[DXVersion=\"9\"][@AssessmentName=\"Batch\"]/AssessmentRunTime/Description/text()",
   "$S3": "spacing",
@@ -164,31 +164,31 @@
   "Directshow编码时间": [ "//Metrics/CPUMetrics/DshowEncodeTime/text()", "s" ],
   "加密详细信息": "subline",
   "$R7": {
-    "最低": ["//CPUEncryptionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Min/text()", "B/S"],
-    "最高": ["//CPUEncryptionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Max/text()", "B/S"],
-    "中间": ["//CPUEncryptionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Median/text()", "B/S"],
-    "折合": ["//CPUEncryptionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Mean/text()", "B/S"]
+    "最低": [ "//CPUEncryptionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Min/text()", "B/S" ],
+    "最高": [ "//CPUEncryptionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Max/text()", "B/S" ],
+    "中位数": [ "//CPUEncryptionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Median/text()", "B/S" ],
+    "平均值": [ "//CPUEncryptionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Mean/text()", "B/S" ]
   },
   "解压详细信息": "subline",
   "$R8": {
-    "最低": ["//CPUCompressionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Min/text()", "B/S"],
-    "最高": ["//CPUCompressionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Max/text()", "B/S"],
-    "中间": ["//CPUCompressionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Median/text()", "B/S"],
-    "折合": ["//CPUCompressionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Mean/text()", "B/S"]
-  },  
+    "最低": [ "//CPUCompressionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Min/text()", "B/S" ],
+    "最高": [ "//CPUCompressionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Max/text()", "B/S" ],
+    "中位数": [ "//CPUCompressionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Median/text()", "B/S" ],
+    "平均值": [ "//CPUCompressionAssessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Mean/text()", "B/S" ]
+  },
   "加密2详细信息": "subline",
   "$R9": {
-    "最低": ["//CPUEncryption2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Min/text()", "B/S"],
-    "最高": ["//CPUEncryption2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Max/text()", "B/S"],
-    "中间": ["//CPUEncryption2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Median/text()", "B/S"],
-    "折合": ["//CPUEncryption2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Mean/text()", "B/S"]
+    "最低": [ "//CPUEncryption2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Min/text()", "B/S" ],
+    "最高": [ "//CPUEncryption2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Max/text()", "B/S" ],
+    "中位数": [ "//CPUEncryption2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Median/text()", "B/S" ],
+    "平均值": [ "//CPUEncryption2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Mean/text()", "B/S" ]
   },
   "解压2详细信息": "subline",
   "$R10": {
-    "最低": ["//CPUCompression2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Min/text()", "B/S"],
-    "最高": ["//CPUCompression2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Max/text()", "B/S"],
-    "中间": ["//CPUCompression2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Median/text()", "B/S"],
-    "折合": ["//CPUCompression2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Mean/text()", "B/S"]
+    "最低": [ "//CPUCompression2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Min/text()", "B/S" ],
+    "最高": [ "//CPUCompression2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Max/text()", "B/S" ],
+    "中位数": [ "//CPUCompression2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Median/text()", "B/S" ],
+    "平均值": [ "//CPUCompression2Assessment[MaxThreads=\"NumberOfSchedulableUnits\"]/PerCPUData/CPUData/Mean/text()", "B/S" ]
   },
   "内存": "Line",
   "物理内存总数": [ "//SystemConfig/Memory/TotalPhysical/Bytes/text()", "字节" ],
@@ -203,16 +203,16 @@
   "内存带宽": [ "//Metrics/MemoryMetrics/Bandwidth/text()", "MB/s" ],
   "内存带宽详细信息": "subline",
   "$R11": {
-    "最低": ["//SystemMemoryBandwidth/PerCPUData/CPUData/Min/text()", "B/S"],
-    "最高": ["//SystemMemoryBandwidth/PerCPUData/CPUData/Max/text()", "B/S"],
-    "中间": ["//SystemMemoryBandwidth/PerCPUData/CPUData/Median/text()", "B/S"],
-    "折合": ["//SystemMemoryBandwidth/PerCPUData/CPUData/Mean/text()", "B/S"]
-  },  
+    "最低": [ "//SystemMemoryBandwidth/PerCPUData/CPUData/Min/text()", "B/S" ],
+    "最高": [ "//SystemMemoryBandwidth/PerCPUData/CPUData/Max/text()", "B/S" ],
+    "中位数": [ "//SystemMemoryBandwidth/PerCPUData/CPUData/Median/text()", "B/S" ],
+    "平均值": [ "//SystemMemoryBandwidth/PerCPUData/CPUData/Mean/text()", "B/S" ]
+  },
   "显示器": "Line",
   "数量": "//SystemConfig/Monitors/Count/text()",
   "总像素数": "//SystemConfig/Monitors/TotalMonitorPixels/text()",
   "$S30": "Spacing",
-  "$R2": {  
+  "$R2": {
     "设备名": "//SystemConfig/Monitors/Monitor/DeviceName/text()",
     "宽度": "//SystemConfig/Monitors/Monitor/Width/text()",
     "高度": "//SystemConfig/Monitors/Monitor/Height/text()",
@@ -239,8 +239,8 @@
   "$版本号": "//SystemConfig/Graphics/DriverVersion/@Friendly",
   "更新日期": "//SystemConfig/Graphics/DriverDate/@Friendly",
   "显存": "subline",
-  "专用显存": ["//SystemConfig/Graphics/DedicatedVideoMemory/text()", "字节"],
-  "公共显存": ["//SystemConfig/Graphics/SharedSystemMemory/text()", "字节"],
+  "专用显存": [ "//SystemConfig/Graphics/DedicatedVideoMemory/text()", "字节" ],
+  "公共显存": [ "//SystemConfig/Graphics/SharedSystemMemory/text()", "字节" ],
   "兼容性": "subline",
   "顶点着色器配置文件": "//SystemConfig/Graphics/VertexShaderProfile/text()",
   "像素着色器配置文件": "//SystemConfig/Graphics/PixelShaderProfile/text()",
@@ -274,7 +274,7 @@
       }
     ]
   },
-  "其他盘": "subline",
+  "其他硬盘": "subline",
   "$R5": {
     "$名称": "//SystemConfig/Disk/Disk/Model/text()",
     "来源": "//SystemConfig/Disk/Disk/Vendor/text()",
@@ -307,5 +307,5 @@
     "."
   ],
   "系统": "//SystemConfig/OSVersion/OSName/text()",
-  "代号": "//SystemConfig/OSVersion/BuildLab/text()"
+  "编译号": "//SystemConfig/OSVersion/BuildLab/text()"
 }

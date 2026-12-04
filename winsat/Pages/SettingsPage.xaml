@@ -68,8 +68,18 @@
                             SelectionChanged="Language_SelectionChanged"
                         >
                             <ComboBoxItem Content="Use system settings" Tag="Default" />
-                            <ComboBoxItem Content="简体中文" Tag="zh-CN" />
+                            <ComboBoxItem Content="العربية" Tag="ar-SA" />
+                            <ComboBoxItem Content="Deutsch" Tag="de-DE" />
                             <ComboBoxItem Content="English" Tag="en-US" />
+                            <ComboBoxItem Content="Español" Tag="es-ES" />
+                            <ComboBoxItem Content="Français" Tag="fr-FR" />
+                            <ComboBoxItem Content="日本語" Tag="ja-JP" />
+                            <ComboBoxItem Content="한국어" Tag="ko-KR" />
+                            <ComboBoxItem Content="Português (Brasil)" Tag="pt-br" />
+                            <ComboBoxItem Content="Русский" Tag="ru-RU" />
+                            <ComboBoxItem Content="Türkçe" Tag="tr-TR" />
+                            <ComboBoxItem Content="简体中文" Tag="zh-CN" />
+                            <ComboBoxItem Content="繁體中文" Tag="zh-TW" />
                         </ComboBox>
                     </toolkit:SettingsCard>
 

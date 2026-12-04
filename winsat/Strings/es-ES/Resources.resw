@@ -1,0 +1,626 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About.Text" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="AppTheme.Description" xml:space="preserve">
+    <value>Establezca el aspecto del tema del software.</value>
+  </data>
+  <data name="AppTheme.Header" xml:space="preserve">
+    <value>Tema del software</value>
+  </data>
+  <data name="BaseScore.Text" xml:space="preserve">
+    <value>Puntuación base</value>
+  </data>
+  <data name="CalcPerSecond.Text" xml:space="preserve">
+    <value>Cálculos por segundo</value>
+  </data>
+  <data name="CloneCommandCopied" xml:space="preserve">
+    <value>El comando de clonación se ha copiado al portapapeles.</value>
+  </data>
+  <data name="CloneRepoHeader.Header" xml:space="preserve">
+    <value>Clonar repositorio</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="Component.Text" xml:space="preserve">
+    <value>Componente</value>
+  </data>
+  <data name="CopiedTitle" xml:space="preserve">
+    <value>Copiado</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="CopyAndClose" xml:space="preserve">
+    <value>Copiar y cerrar</value>
+  </data>
+  <data name="DarkTheme.Content" xml:space="preserve">
+    <value>Oscuro</value>
+  </data>
+  <data name="Delete.Text" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="DeleteCanceled" xml:space="preserve">
+    <value>El usuario ha cancelado la selección.</value>
+  </data>
+  <data name="DeleteConfirmButton.Content" xml:space="preserve">
+    <value>Sí, acepto eliminarlo.</value>
+  </data>
+  <data name="DeleteConfirmText.Text" xml:space="preserve">
+    <value>¿Quiere eliminar este archivo de configuración? ¡Esta acción no se puede deshacer!</value>
+  </data>
+  <data name="DependenciesHeader.Header" xml:space="preserve">
+    <value>Dependencias</value>
+  </data>
+  <data name="DesktopGraphics.Text" xml:space="preserve">
+    <value>Rendimiento de gráficos de escritorio</value>
+  </data>
+  <data name="Dev" xml:space="preserve">
+    <value>Versión de desarrollo</value>
+  </data>
+  <data name="DirectoryNotFoundContent" xml:space="preserve">
+    <value>No se encuentra la carpeta de análisis: {0}</value>
+  </data>
+  <data name="DirectoryNotFoundTitle" xml:space="preserve">
+    <value>No se encuentra el directorio</value>
+  </data>
+  <data name="DiskTransferRate.Text" xml:space="preserve">
+    <value>Velocidad de transferencia de datos del disco</value>
+  </data>
+  <data name="ErrorDialogTitle" xml:space="preserve">
+    <value>Se ha producido un error</value>
+  </data>
+  <data name="FileNotExist" xml:space="preserve">
+    <value>El archivo no existe</value>
+  </data>
+  <data name="GamingGraphics.Text" xml:space="preserve">
+    <value>Gráficos para juegos:</value>
+  </data>
+  <data name="GamingGraphicsDesc.Text" xml:space="preserve">
+    <value>Rendimiento de gráficos 3D para empresas y juegos</value>
+  </data>
+  <data name="GetScore" xml:space="preserve">
+    <value>Evaluar este equipo</value>
+  </data>
+  <data name="Graphics.Text" xml:space="preserve">
+    <value>Gráficos:</value>
+  </data>
+  <data name="HardwareChangedText" xml:space="preserve">
+    <value>Solicitud para actualizar el Índice de experiencia de Windows.</value>
+  </data>
+  <data name="HardwareChangedTitle" xml:space="preserve">
+    <value>Se ha detectado hardware nuevo</value>
+  </data>
+  <data name="Home.Content" xml:space="preserve">
+    <value>Inicio</value>
+  </data>
+  <data name="HomeDesc.Text" xml:space="preserve">
+    <value>El Índice de experiencia de Windows puede evaluar los componentes principales del sistema, con puntuaciones de 1,0 a 9,9.</value>
+  </data>
+  <data name="HomeTitle.Text" xml:space="preserve">
+    <value>Para evaluar este equipo y mejorar el rendimiento</value>
+  </data>
+  <data name="LastUpdateTime" xml:space="preserve">
+    <value>Última actualización: {0}</value>
+  </data>
+  <data name="LatestFileWarning.Text" xml:space="preserve">
+    <value>No se puede eliminar este archivo porque es la versión más reciente.</value>
+  </data>
+  <data name="LatestScore.Text" xml:space="preserve">
+    <value>La puntuación está actualizada.</value>
+  </data>
+  <data name="License.Content" xml:space="preserve">
+    <value>Licencia</value>
+  </data>
+  <data name="LicenseReadFailed" xml:space="preserve">
+    <value>No se puede leer el archivo de licencia.</value>
+  </data>
+  <data name="LightTheme.Content" xml:space="preserve">
+    <value>Claro</value>
+  </data>
+  <data name="LoadFileErrorTitle.Title" xml:space="preserve">
+    <value>Error al cargar</value>
+  </data>
+  <data name="Loading.Text" xml:space="preserve">
+    <value>Cargando</value>
+  </data>
+  <data name="LoadSymbolErrorTitle.Title" xml:space="preserve">
+    <value>Error al cargar los símbolos</value>
+  </data>
+  <data name="MemoryOps.Text" xml:space="preserve">
+    <value>Operaciones de memoria por segundo</value>
+  </data>
+  <data name="MemoryRAM.Text" xml:space="preserve">
+    <value>Memoria (RAM):</value>
+  </data>
+  <data name="MitLicenseTitle" xml:space="preserve">
+    <value>Licencia MIT</value>
+  </data>
+  <data name="NavigationLeft.Content" xml:space="preserve">
+    <value>Izquierda</value>
+  </data>
+  <data name="NavigationLocation.Description" xml:space="preserve">
+    <value>Elija dónde se muestra la barra de navegación.</value>
+  </data>
+  <data name="NavigationLocation.Header" xml:space="preserve">
+    <value>Posición de la barra de navegación</value>
+  </data>
+  <data name="NavigationTop.Content" xml:space="preserve">
+    <value>Arriba</value>
+  </data>
+  <data name="NoScored" xml:space="preserve">
+    <value>(Sin evaluar)</value>
+  </data>
+  <data name="NoScoredXAML.Text" xml:space="preserve">
+    <value>(Sin evaluar)</value>
+  </data>
+  <data name="NotGetTip" xml:space="preserve">
+    <value>El Índice de experiencia de Windows todavía no se ha configurado.</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>Aceptar</value>
+  </data>
+  <data name="ParserMissing" xml:space="preserve">
+    <value>Falta el analizador, por lo que no se puede cargar la vista sencilla.</value>
+  </data>
+  <data name="PermissionDeniedContent" xml:space="preserve">
+    <value>No se puede leer la carpeta. Ejecute la aplicación como administrador.</value>
+  </data>
+  <data name="PermissionDeniedTitle" xml:space="preserve">
+    <value>Permisos insuficientes</value>
+  </data>
+  <data name="Personalization.Text" xml:space="preserve">
+    <value>Personalización y comportamiento</value>
+  </data>
+  <data name="PrimaryDisk.Text" xml:space="preserve">
+    <value>Disco duro principal:</value>
+  </data>
+  <data name="Processor.Text" xml:space="preserve">
+    <value>Procesador:</value>
+  </data>
+  <data name="ProductInfo.Description" xml:space="preserve">
+    <value>© 2026 xystudio. Todos los derechos reservados.</value>
+  </data>
+  <data name="ProductInfo.Header" xml:space="preserve">
+    <value>Índice de experiencia de Windows</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="RefreshComplete.Text" xml:space="preserve">
+    <value>¡Actualización completada!</value>
+  </data>
+  <data name="RefreshXAML.Content" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="ReloadAssessment.Content" xml:space="preserve">
+    <value>Volver a cargar la evaluación</value>
+  </data>
+  <data name="RerunAssessment.Content" xml:space="preserve">
+    <value>Volver a ejecutar la evaluación</value>
+  </data>
+  <data name="RestartLater" xml:space="preserve">
+    <value>Más tarde</value>
+  </data>
+  <data name="RestartNow" xml:space="preserve">
+    <value>Reiniciar ahora</value>
+  </data>
+  <data name="RestartRequiredText" xml:space="preserve">
+    <value>El nuevo idioma se aplicará después de reiniciar la aplicación.</value>
+  </data>
+  <data name="RestartRequiredTitle" xml:space="preserve">
+    <value>Es necesario reiniciar</value>
+  </data>
+  <data name="ScoredItems.Text" xml:space="preserve">
+    <value>Elemento evaluado</value>
+  </data>
+  <data name="SelectFilePlaceholder.PlaceholderText" xml:space="preserve">
+    <value>Seleccione un archivo para obtener una vista previa</value>
+  </data>
+  <data name="SelectScoreFile.Text" xml:space="preserve">
+    <value>Seleccione un archivo de benchmark:</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Configuración</value>
+  </data>
+  <data name="SourceCode.Text" xml:space="preserve">
+    <value>Código fuente</value>
+  </data>
+  <data name="SourceCodeHeader.Header" xml:space="preserve">
+    <value>Código fuente</value>
+  </data>
+  <data name="SubScore.Text" xml:space="preserve">
+    <value>Subpuntuación</value>
+  </data>
+  <data name="subScoreTip.Text" xml:space="preserve">
+    <value>Se determina por la subpuntuación más baja</value>
+  </data>
+  <data name="SubmitBugHeader.Header" xml:space="preserve">
+    <value>Notificar un error</value>
+  </data>
+  <data name="SystemTheme.Content" xml:space="preserve">
+    <value>Usar la configuración del sistema</value>
+  </data>
+  <data name="Title.Title" xml:space="preserve">
+    <value>XyStudio Benchmark</value>
+  </data>
+  <data name="Visualized.Text" xml:space="preserve">
+    <value>Visualización</value>
+  </data>
+  <data name="Sound.Header" xml:space="preserve">
+    <value>Sonido</value>
+  </data>
+  <data name="Sound.Description" xml:space="preserve">
+    <value>Los controles proporcionan respuesta audible</value>
+  </data>
+  <data name="SpatialSound.Header" xml:space="preserve">
+    <value>Habilitar audio espacial</value>
+  </data>
+  <data name="SpatialSound.Description" xml:space="preserve">
+    <value>Proporciona una experiencia más envolvente.</value>
+  </data>
+  <data name="Background.Header" xml:space="preserve">
+    <value>Material del fondo</value>
+  </data>
+  <data name="Background.Description" xml:space="preserve">
+    <value>Elija el material de fondo de la aplicación que desea mostrar.</value>
+  </data>
+  <data name="BackgroundNone.Content" xml:space="preserve">
+    <value>Ninguno</value>
+  </data>
+  <data name="LoadFileErrorTitleCS" xml:space="preserve">
+    <value>Error al cargar</value>
+  </data>
+  <data name="Working.Text" xml:space="preserve">
+    <value>En curso</value>
+  </data>
+  <data name="ExportSuccessBarTitle.Title" xml:space="preserve">
+    <value>Exportación completada</value>
+  </data>
+  <data name="ExportSuccessBarTitle.Message" xml:space="preserve">
+    <value>El archivo de exportación se encuentra en:</value>
+  </data>
+  <data name="ExportSuccessBarTitleCS" xml:space="preserve">
+    <value>El archivo de exportación se encuentra en:</value>
+  </data>
+  <data name="OpenExportFileButton.Content" xml:space="preserve">
+    <value>Abrir</value>
+  </data>
+  <data name="ExportFileErrorXAML.Title" xml:space="preserve">
+    <value>Error al exportar; inténtelo de nuevo</value>
+  </data>
+  <data name="WSTExtDesc" xml:space="preserve">
+    <value>Archivo de exportación del Índice de experiencia de Windows</value>
+  </data>
+  <data name="HTMLExtDesc" xml:space="preserve">
+    <value>Documento HTML</value>
+  </data>
+  <data name="PrevStep.Content" xml:space="preserve">
+    <value>Anterior</value>
+  </data>
+  <data name="ExportButton.Content" xml:space="preserve">
+    <value>Exportar</value>
+  </data>
+  <data name="SelectExportFile.Text" xml:space="preserve">
+    <value>Seleccione los archivos de benchmark que desea incluir en el archivo de exportación:</value>
+  </data>
+  <data name="SelectAllOptions.Content" xml:space="preserve">
+    <value>Seleccionar todo</value>
+  </data>
+  <data name="NoFileSelected" xml:space="preserve">
+    <value>Seleccione al menos un archivo de benchmark.</value>
+  </data>
+  <data name="ExportWizardTitle" xml:space="preserve">
+    <value>Asistente para exportar</value>
+  </data>
+  <data name="ExportWSTTitle.Text" xml:space="preserve">
+    <value>Exportar como paquete</value>
+  </data>
+  <data name="ExportWSTDesc.Text" xml:space="preserve">
+    <value>El paquete se puede importar como archivo de benchmark, pero no es fácil
+de leer.
+Tenga en cuenta que solo se exportan los archivos de análisis avanzado, no las
+puntuaciones originales.</value>
+  </data>
+  <data name="ExportHTMLTitle.Text" xml:space="preserve">
+    <value>Exportar como HTML</value>
+  </data>
+  <data name="ExportHTMLDesc.Text" xml:space="preserve">
+    <value>Los archivos HTML se pueden ver fácilmente en un explorador o imprimir.
+Sin embargo, ya no podrá importar este archivo.</value>
+  </data>
+  <data name="EasyViewCheckbox.Content" xml:space="preserve">
+    <value>Incluir una tabla de puntuaciones simplificada</value>
+  </data>
+  <data name="ImportExport.Text" xml:space="preserve">
+    <value>Importación y exportación</value>
+  </data>
+  <data name="ImportScore.Content" xml:space="preserve">
+    <value>Importar un archivo de benchmark</value>
+  </data>
+  <data name="ExportScore.Content" xml:space="preserve">
+    <value>Exportar un archivo de benchmark</value>
+  </data>
+  <data name="ExportWarningBarTitle.Title" xml:space="preserve">
+    <value>Se omitieron algunos archivos</value>
+  </data>
+  <data name="ImportWizardTitle" xml:space="preserve">
+    <value>Asistente para importar</value>
+  </data>
+  <data name="ImportFileTip.Text" xml:space="preserve">
+    <value>Seleccione el archivo .wst que desea importar:</value>
+  </data>
+  <data name="ImportPathBox.PlaceholderText" xml:space="preserve">
+    <value>Ruta del archivo .wst</value>
+  </data>
+  <data name="ImportStartButton.Content" xml:space="preserve">
+    <value>Importar</value>
+  </data>
+  <data name="BrowseFileTip" xml:space="preserve">
+    <value>Examinar...</value>
+  </data>
+  <data name="ImportSuccessBarTitle.Title" xml:space="preserve">
+    <value>Importación completada</value>
+  </data>
+  <data name="ImportWarningBarTitle.Title" xml:space="preserve">
+    <value>Se omitieron algunos archivos</value>
+  </data>
+  <data name="ImportErrorBarTitle.Title" xml:space="preserve">
+    <value>Error de importación</value>
+  </data>
+  <data name="ImportFileNotExist" xml:space="preserve">
+    <value>El archivo no existe. Compruebe la ruta e inténtelo de nuevo.</value>
+  </data>
+  <data name="ImportFileCorrupted" xml:space="preserve">
+    <value>El archivo está dañado o no es un paquete .wst válido.</value>
+  </data>
+  <data name="ImportPermissionDenied" xml:space="preserve">
+    <value>Permiso denegado. No se puede leer el paquete ni escribir en la carpeta Scores.</value>
+  </data>
+  <data name="ImportNoFile" xml:space="preserve">
+    <value>El paquete no contiene ningún archivo.</value>
+  </data>
+  <data name="ImportDuplicateSkipped" xml:space="preserve">
+    <value>Los siguientes archivos son idénticos a puntuaciones existentes y se omitieron:</value>
+  </data>
+  <data name="ImportDuplicateReason" xml:space="preserve">
+    <value>{0} (idéntico a {1})</value>
+  </data>
+  <data name="ExportCard.Header" xml:space="preserve">
+    <value>Resultado de la importación o exportación</value>
+  </data>
+  <data name="ExportCard.Description" xml:space="preserve">
+    <value>Se puede usar para que los ingenieros realicen análisis de rendimiento o para hacer copias de seguridad de los resultados.</value>
+  </data>
+  <data name="Advanced.Description" xml:space="preserve">
+    <value>Vea información detallada para analizar a fondo el rendimiento del equipo.</value>
+  </data>
+  <data name="Advanced.Header" xml:space="preserve">
+    <value>Información avanzada</value>
+  </data>
+  <data name="ExportWebReportTitle.Text" xml:space="preserve">
+    <value>Página web simplificada</value>
+  </data>
+  <data name="ExportWebReportDesc.Text" xml:space="preserve">
+    <value>Genere una página web optimizada para imprimir con el título, la tabla de puntuaciones, la visualización y el código fuente.
+Sin embargo, ya no podrá volver a importar este archivo.</value>
+  </data>
+  <data name="WebReportPanelHint" xml:space="preserve">
+    <value>La página se guarda como .html y se abre en el explorador; el diseño de impresión (A4) ya está incluido.</value>
+  </data>
+  <data name="WebReportLaunchFailed" xml:space="preserve">
+    <value>La página se generó, pero no se pudo abrir en un explorador.</value>
+  </data>
+  <data name="WebReportHint" xml:space="preserve">
+    <value>Pulse Ctrl+P en el explorador para imprimir esta página; el diseño de impresión se aplica automáticamente.</value>
+  </data>
+  <data name="PrintCard.Header" xml:space="preserve">
+    <value>Imprimir informe</value>
+  </data>
+  <data name="PrintCard.Description" xml:space="preserve">
+    <value>Imprima un diseño A4 con el título, la tabla de puntuaciones, la visualización y el código fuente; la vista previa y la impresión se controlan desde el cuadro de diálogo de impresión del sistema.</value>
+  </data>
+  <data name="PrintButtonText.Text" xml:space="preserve">
+    <value>Imprimir</value>
+  </data>
+  <data name="PrintButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Imprimir el informe de evaluación</value>
+  </data>
+  <data name="PrintDialogTitle" xml:space="preserve">
+    <value>Imprimir informe</value>
+  </data>
+  <data name="PrintSelectPrompt" xml:space="preserve">
+    <value>Seleccione el archivo de evaluación que desea imprimir:</value>
+  </data>
+  <data name="PrintConfirm" xml:space="preserve">
+    <value>Imprimir</value>
+  </data>
+  <data name="PrintPreparing" xml:space="preserve">
+    <value>Preparando páginas…</value>
+  </data>
+  <data name="PrintNoFile" xml:space="preserve">
+    <value>No hay ningún archivo de evaluación disponible.</value>
+  </data>
+  <data name="PrintFailedTitle" xml:space="preserve">
+    <value>No se pudo imprimir</value>
+  </data>
+  <data name="PrintTaskName" xml:space="preserve">
+    <value>Informe del Índice de experiencia de Windows</value>
+  </data>
+  <data name="PrintReportTitle" xml:space="preserve">
+    <value>Informe del Índice de experiencia de Windows</value>
+  </data>
+  <data name="PrintReportSubtitle" xml:space="preserve">
+    <value>Archivo: {0}    Generado: {1}</value>
+  </data>
+  <data name="cs_Component" xml:space="preserve">
+    <value>Componente</value>
+  </data>
+  <data name="cs_ScoredItems" xml:space="preserve">
+    <value>Elemento evaluado</value>
+  </data>
+  <data name="cs_SubScore" xml:space="preserve">
+    <value>Subpuntuación</value>
+  </data>
+  <data name="cs_BaseScore" xml:space="preserve">
+    <value>Puntuación base</value>
+  </data>
+  <data name="cs_subScoreTip" xml:space="preserve">
+    <value>Se determina por la subpuntuación más baja</value>
+  </data>
+  <data name="cs_Processor" xml:space="preserve">
+    <value>Procesador:</value>
+  </data>
+  <data name="cs_MemoryRAM" xml:space="preserve">
+    <value>Memoria (RAM):</value>
+  </data>
+  <data name="cs_Graphics" xml:space="preserve">
+    <value>Gráficos:</value>
+  </data>
+  <data name="cs_GamingGraphics" xml:space="preserve">
+    <value>Gráficos para juegos:</value>
+  </data>
+  <data name="cs_PrimaryDisk" xml:space="preserve">
+    <value>Disco duro principal:</value>
+  </data>
+  <data name="cs_DiskTransferRate" xml:space="preserve">
+    <value>Velocidad de transferencia de datos del disco</value>
+  </data>
+  <data name="cs_CalcPerSecond" xml:space="preserve">
+    <value>Cálculos por segundo</value>
+  </data>
+  <data name="cs_DesktopGraphics" xml:space="preserve">
+    <value>Rendimiento de gráficos de escritorio</value>
+  </data>
+  <data name="cs_MemoryOps" xml:space="preserve">
+    <value>Operaciones de memoria por segundo</value>
+  </data>
+  <data name="cs_GamingGraphicsDesc" xml:space="preserve">
+    <value>Rendimiento de gráficos 3D para empresas y juegos</value>
+  </data>
+  <data name="MissingFormat" xml:space="preserve">
+    <value>El archivo '{0}' no existe; se omite</value>
+  </data>
+  <data name="FailedFormat" xml:space="preserve">
+    <value>No se pudo escribir el paquete wst '{0}': {1}</value>
+  </data>
+</root>

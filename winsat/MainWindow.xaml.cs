@@ -5,8 +5,10 @@ using Microsoft.UI.Xaml.Media;
 using System;
 using Windows.ApplicationModel.Resources;
 using Windows.UI.ApplicationSettings;
+using Windows.Storage;
 using winsat.helpers;
 using winsat.pages;
+using System.Diagnostics;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -55,6 +57,40 @@ namespace winsat
             ApplyTheme(AppSettings.Theme);
             ApplyBackground(AppSettings.Background);
             SetNavigationLocation(AppSettings.NavigationLocation);
+
+            CheckWindowsBuild();
+
+            // 获取 AppWindow 并订阅 Closing 事件
+            var appWindow = this.AppWindow;
+            appWindow.Closing += OnAppWindowClosing;
+        }
+
+        private void OnAppWindowClosing(AppWindow sender, AppWindowClosingEventArgs args)
+        {
+            // 在窗口关闭前，将当前编译写入 LocalSettings
+            AppSettings.LastRunIsWin11 = WindowsVersion.isWin11;
+        }
+
+        private void CheckWindowsBuild()
+        {
+            if (!AppSettings.LastRunIsWin11 && WindowsVersion.isWin11)
+            {
+                string new_bg;
+                if (AppSettings.Background == AppSettings.Arcylic)
+                {
+                    new_bg = AppSettings.Mica;
+                }
+                else if (AppSettings.Background == AppSettings.ArcylicThin)
+                {
+                    new_bg = AppSettings.MicaAlt;
+                } else
+                {
+                    new_bg = AppSettings.Background;
+                }
+
+                AppSettings.Background = new_bg;
+                ApplyBackground(new_bg);
+            }
         }
 
         /// <summary>
@@ -77,6 +113,7 @@ namespace winsat
             }
             catch (Exception)
             {
+                Debug.WriteLine("Error!");
                 // 系统不支持 PreferredTheme 时忽略，标题栏按钮保持系统默认配色。
             }
         }

@@ -14,6 +14,14 @@ namespace winsat.pages
         public DebugPage()
         {
             this.InitializeComponent();
+
+            toggle_button.IsChecked = WindowsVersion.isWin11;
+            version_text.Text = $"Build: {WindowsVersion.build}";
+        }
+
+        private void ToggleButton_Click(object sender, RoutedEventArgs e)
+        {
+            WindowsVersion.isWin11 = !WindowsVersion.isWin11;
         }
     }
 }

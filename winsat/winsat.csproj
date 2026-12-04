@@ -15,7 +15,7 @@
         <Nullable>enable</Nullable>
         <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
 
-		<AppxDefaultResourceQualifiers>Language=en-US;zh-CN</AppxDefaultResourceQualifiers>
+		<AppxDefaultResourceQualifiers>Language=en-US;zh-CN;fr-FR;de-DE;ru-RU;es-ES;ar-SA;pt-BR;ja-JP;ko-KR;tr-TR;zh-TW</AppxDefaultResourceQualifiers>
     </PropertyGroup>
 
     <ItemGroup>
@@ -69,10 +69,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <Folder Include="Styles\" />
-    </ItemGroup>
-
-    <ItemGroup>
         <Manifest Include="$(ApplicationManifest)" />
     </ItemGroup>
 
@@ -112,7 +108,7 @@
     <!-- Publish Properties -->
     <PropertyGroup>
         <Version>2.2.1</Version>
-        <AssemblyVersion>$(Version).0</AssemblyVersion>
+        <AssemblyVersion>$(Version).38</AssemblyVersion>
         <AssemblyFileVersion>$(AssemblyVersion)</AssemblyFileVersion>
         <PublishReadyToRun Condition="'$(Configuration)' == 'Debug'">False</PublishReadyToRun>
         <PublishReadyToRun Condition="'$(Configuration)' != 'Debug'">True</PublishReadyToRun>
@@ -137,11 +133,11 @@
         然后换掉 parser\parser.dll、parser\xml_parser.pyd 和 parser\runtime\。
     -->
     <Target Name="WarnParserPayloadPlatform" BeforeTargets="Build" Condition="'$(Platform)' == 'x86' or '$(Platform)' == 'ARM64' or '$(Platform)' == 'arm64'">
-        <Warning Text="parser\ 里的 parser.dll / xml_parser.pyd 是 x64 版本（当前 Platform=$(Platform)），运行时会加载失败；打 ARM64/x86 包前需要重新编译这两个 .pyd。" />
+        <Warning Text="Parser File is x64 version, you should build for your platform manually." />
     </Target>
 
     <!-- parser\ 还没组装时给一句能照着敲的命令，别等运行时报 DllNotFoundException -->
     <Target Name="WarnMissingParserPayload" BeforeTargets="Build" Condition="!Exists('$(MSBuildProjectDirectory)\parser\parser.dll')">
-        <Warning Text="winsat\parser\parser.dll 不存在：先执行仓库根目录的 .\stage_parser.ps1 组装解析器组件（否则应用启动后无法分析跑分）。" />
+        <Warning Text="Parser not found: parser tool will be disabled." />
     </Target>
 </Project>

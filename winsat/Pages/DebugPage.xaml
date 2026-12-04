@@ -14,6 +14,8 @@
                 Margin="0,40,36,36"
                 Style="{StaticResource TitleTextBlockStyle}"
                 Text="Debugging" />
+            <TextBlock x:Name="version_text" />
+            <ToggleButton x:Name="toggle_button" Content="Windows 11 mode" Click="ToggleButton_Click" />
         </StackPanel>
     </Grid>
 </Page>

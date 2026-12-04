@@ -347,7 +347,6 @@ namespace winsat.pages
             }
             catch (Exception ex) when (ex is ArgumentException || ex is DirectoryNotFoundException || ex is UnauthorizedAccessException)
             {
-                Debug.WriteLine($"[WST] 读取跑分目录失败: {ex.Message}");
                 files = new List<string>();
             }
 

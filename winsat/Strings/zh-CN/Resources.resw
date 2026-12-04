@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <!-- 
+	<!-- 
     Microsoft ResX Schema 
     
     Version 2.0
@@ -59,566 +59,566 @@
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
-  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
-    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
-    <xsd:element name="root" msdata:IsDataSet="true">
-      <xsd:complexType>
-        <xsd:choice maxOccurs="unbounded">
-          <xsd:element name="metadata">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" />
-              </xsd:sequence>
-              <xsd:attribute name="name" use="required" type="xsd:string" />
-              <xsd:attribute name="type" type="xsd:string" />
-              <xsd:attribute name="mimetype" type="xsd:string" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="assembly">
-            <xsd:complexType>
-              <xsd:attribute name="alias" type="xsd:string" />
-              <xsd:attribute name="name" type="xsd:string" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="data">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
-              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
-              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
-              <xsd:attribute ref="xml:space" />
-            </xsd:complexType>
-          </xsd:element>
-          <xsd:element name="resheader">
-            <xsd:complexType>
-              <xsd:sequence>
-                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
-              </xsd:sequence>
-              <xsd:attribute name="name" type="xsd:string" use="required" />
-            </xsd:complexType>
-          </xsd:element>
-        </xsd:choice>
-      </xsd:complexType>
-    </xsd:element>
-  </xsd:schema>
-  <resheader name="resmimetype">
-    <value>text/microsoft-resx</value>
-  </resheader>
-  <resheader name="version">
-    <value>2.0</value>
-  </resheader>
-  <resheader name="reader">
-    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <resheader name="writer">
-    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </resheader>
-  <data name="About.Text" xml:space="preserve">
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="metadata">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" />
+							</xsd:sequence>
+							<xsd:attribute name="name" use="required" type="xsd:string" />
+							<xsd:attribute name="type" type="xsd:string" />
+							<xsd:attribute name="mimetype" type="xsd:string" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="assembly">
+						<xsd:complexType>
+							<xsd:attribute name="alias" type="xsd:string" />
+							<xsd:attribute name="name" type="xsd:string" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="About.Text" xml:space="preserve">
     <value>关于</value>
   </data>
-  <data name="AppTheme.Description" xml:space="preserve">
+	<data name="AppTheme.Description" xml:space="preserve">
     <value>设置软件的主题展示。</value>
   </data>
-  <data name="AppTheme.Header" xml:space="preserve">
+	<data name="AppTheme.Header" xml:space="preserve">
     <value>软件主题</value>
   </data>
-  <data name="BaseScore.Text" xml:space="preserve">
+	<data name="BaseScore.Text" xml:space="preserve">
     <value>基本分数</value>
   </data>
-  <data name="CalcPerSecond.Text" xml:space="preserve">
+	<data name="CalcPerSecond.Text" xml:space="preserve">
     <value>每秒计算速度</value>
   </data>
-  <data name="CloneCommandCopied" xml:space="preserve">
+	<data name="CloneCommandCopied" xml:space="preserve">
     <value>克隆命令已复制到剪贴板。</value>
   </data>
-  <data name="CloneRepoHeader.Header" xml:space="preserve">
+	<data name="CloneRepoHeader.Header" xml:space="preserve">
     <value>克隆仓库</value>
   </data>
-  <data name="Close" xml:space="preserve">
+	<data name="Close" xml:space="preserve">
     <value>关闭</value>
   </data>
-  <data name="Component.Text" xml:space="preserve">
+	<data name="Component.Text" xml:space="preserve">
     <value>组件</value>
   </data>
-  <data name="CopiedTitle" xml:space="preserve">
+	<data name="CopiedTitle" xml:space="preserve">
     <value>已复制</value>
   </data>
-  <data name="Copy" xml:space="preserve">
+	<data name="Copy" xml:space="preserve">
     <value>复制</value>
   </data>
-  <data name="CopyAndClose" xml:space="preserve">
+	<data name="CopyAndClose" xml:space="preserve">
     <value>复制并关闭</value>
   </data>
-  <data name="DarkTheme.Content" xml:space="preserve">
+	<data name="DarkTheme.Content" xml:space="preserve">
     <value>深色</value>
   </data>
-  <data name="Delete.Text" xml:space="preserve">
+	<data name="Delete.Text" xml:space="preserve">
     <value>删除</value>
   </data>
-  <data name="DeleteCanceled" xml:space="preserve">
+	<data name="DeleteCanceled" xml:space="preserve">
     <value>用户取消了选择。</value>
   </data>
-  <data name="DeleteConfirmButton.Content" xml:space="preserve">
+	<data name="DeleteConfirmButton.Content" xml:space="preserve">
     <value>是的，我同意删除。</value>
   </data>
-  <data name="DeleteConfirmText.Text" xml:space="preserve">
+	<data name="DeleteConfirmText.Text" xml:space="preserve">
     <value>是否删除该配置文件，删除后不可恢复！</value>
   </data>
-  <data name="DependenciesHeader.Header" xml:space="preserve">
+	<data name="DependenciesHeader.Header" xml:space="preserve">
     <value>项目依赖</value>
   </data>
-  <data name="DesktopGraphics.Text" xml:space="preserve">
+	<data name="DesktopGraphics.Text" xml:space="preserve">
     <value>桌面图形性能</value>
   </data>
-  <data name="Dev" xml:space="preserve">
+	<data name="Dev" xml:space="preserve">
     <value>测试版</value>
   </data>
-  <data name="DirectoryNotFoundContent" xml:space="preserve">
+	<data name="DirectoryNotFoundContent" xml:space="preserve">
     <value>未找到分析文件夹：{0}</value>
   </data>
-  <data name="DirectoryNotFoundTitle" xml:space="preserve">
+	<data name="DirectoryNotFoundTitle" xml:space="preserve">
     <value>目录不存在</value>
   </data>
-  <data name="DiskTransferRate.Text" xml:space="preserve">
+	<data name="DiskTransferRate.Text" xml:space="preserve">
     <value>硬盘数据传输速率</value>
   </data>
-  <data name="ErrorDialogTitle" xml:space="preserve">
+	<data name="ErrorDialogTitle" xml:space="preserve">
     <value>发生了一个错误</value>
   </data>
-  <data name="FileNotExist" xml:space="preserve">
+	<data name="FileNotExist" xml:space="preserve">
     <value>文件不存在</value>
   </data>
-  <data name="GamingGraphics.Text" xml:space="preserve">
+	<data name="GamingGraphics.Text" xml:space="preserve">
     <value>游戏图形:</value>
   </data>
-  <data name="GamingGraphicsDesc.Text" xml:space="preserve">
+	<data name="GamingGraphicsDesc.Text" xml:space="preserve">
     <value>3D 商务和游戏图形性能</value>
   </data>
-  <data name="GetScore" xml:space="preserve">
+	<data name="GetScore" xml:space="preserve">
     <value>为此计算机评分</value>
   </data>
-  <data name="Graphics.Text" xml:space="preserve">
+	<data name="Graphics.Text" xml:space="preserve">
     <value>图形:</value>
   </data>
-  <data name="HardwareChangedText" xml:space="preserve">
+	<data name="HardwareChangedText" xml:space="preserve">
     <value>要求刷新 Windows 体验指数。</value>
   </data>
-  <data name="HardwareChangedTitle" xml:space="preserve">
+	<data name="HardwareChangedTitle" xml:space="preserve">
     <value>检测到新硬件</value>
   </data>
-  <data name="Home.Content" xml:space="preserve">
+	<data name="Home.Content" xml:space="preserve">
     <value>主页</value>
   </data>
-  <data name="HomeDesc.Text" xml:space="preserve">
+	<data name="HomeDesc.Text" xml:space="preserve">
     <value>Windows 体验指数可评估主要系统组件，分数范围从 1.0 到 9.9。</value>
   </data>
-  <data name="HomeTitle.Text" xml:space="preserve">
+	<data name="HomeTitle.Text" xml:space="preserve">
     <value>为此计算机评分并提高性能</value>
   </data>
-  <data name="LastUpdateTime" xml:space="preserve">
+	<data name="LastUpdateTime" xml:space="preserve">
     <value>上次更新: {0}</value>
   </data>
-  <data name="LatestFileWarning.Text" xml:space="preserve">
+	<data name="LatestFileWarning.Text" xml:space="preserve">
     <value>你不能删除此文件，因为该文件是最新版本。</value>
   </data>
-  <data name="LatestScore.Text" xml:space="preserve">
+	<data name="LatestScore.Text" xml:space="preserve">
     <value>你的分数是最新的。</value>
   </data>
-  <data name="License.Content" xml:space="preserve">
+	<data name="License.Content" xml:space="preserve">
     <value>许可证</value>
   </data>
-  <data name="LicenseReadFailed" xml:space="preserve">
+	<data name="LicenseReadFailed" xml:space="preserve">
     <value>无法读取许可证文件。</value>
   </data>
-  <data name="LightTheme.Content" xml:space="preserve">
+	<data name="LightTheme.Content" xml:space="preserve">
     <value>浅色</value>
   </data>
-  <data name="LoadFileErrorTitle.Title" xml:space="preserve">
+	<data name="LoadFileErrorTitle.Title" xml:space="preserve">
     <value>加载时出现错误</value>
   </data>
-  <data name="Loading.Text" xml:space="preserve">
+	<data name="Loading.Text" xml:space="preserve">
     <value>正在加载</value>
   </data>
-  <data name="LoadSymbolErrorTitle.Title" xml:space="preserve">
+	<data name="LoadSymbolErrorTitle.Title" xml:space="preserve">
     <value>加载符号时出现错误</value>
   </data>
-  <data name="MemoryOps.Text" xml:space="preserve">
+	<data name="MemoryOps.Text" xml:space="preserve">
     <value>每秒内存运行速度</value>
   </data>
-  <data name="MemoryRAM.Text" xml:space="preserve">
+	<data name="MemoryRAM.Text" xml:space="preserve">
     <value>内存(RAM):</value>
   </data>
-  <data name="MitLicenseTitle" xml:space="preserve">
+	<data name="MitLicenseTitle" xml:space="preserve">
     <value>MIT 许可证</value>
   </data>
-  <data name="NavigationLeft.Content" xml:space="preserve">
+	<data name="NavigationLeft.Content" xml:space="preserve">
     <value>左侧</value>
   </data>
-  <data name="NavigationLocation.Description" xml:space="preserve">
+	<data name="NavigationLocation.Description" xml:space="preserve">
     <value>选择要显示的导航栏位置。</value>
   </data>
-  <data name="NavigationLocation.Header" xml:space="preserve">
+	<data name="NavigationLocation.Header" xml:space="preserve">
     <value>导航栏位置</value>
   </data>
-  <data name="NavigationTop.Content" xml:space="preserve">
+	<data name="NavigationTop.Content" xml:space="preserve">
     <value>上方</value>
   </data>
-  <data name="NoScored" xml:space="preserve">
+	<data name="NoScored" xml:space="preserve">
     <value>(未评分)</value>
   </data>
-  <data name="NoScoredXAML.Text" xml:space="preserve">
+	<data name="NoScoredXAML.Text" xml:space="preserve">
     <value>(未评分)</value>
   </data>
-  <data name="NotGetTip" xml:space="preserve">
+	<data name="NotGetTip" xml:space="preserve">
     <value>尚未建立 Windows 体验指数。</value>
   </data>
-  <data name="OK" xml:space="preserve">
+	<data name="OK" xml:space="preserve">
     <value>确定</value>
   </data>
-  <data name="ParserMissing" xml:space="preserve">
+	<data name="ParserMissing" xml:space="preserve">
     <value>解析器丢失，无法加载友好试图。</value>
   </data>
-  <data name="PermissionDeniedContent" xml:space="preserve">
+	<data name="PermissionDeniedContent" xml:space="preserve">
     <value>无法读取文件夹，请以管理员身份运行应用程序。</value>
   </data>
-  <data name="PermissionDeniedTitle" xml:space="preserve">
+	<data name="PermissionDeniedTitle" xml:space="preserve">
     <value>权限不足</value>
   </data>
-  <data name="Personalization.Text" xml:space="preserve">
+	<data name="Personalization.Text" xml:space="preserve">
     <value>个性化和行为</value>
   </data>
-  <data name="PrimaryDisk.Text" xml:space="preserve">
+	<data name="PrimaryDisk.Text" xml:space="preserve">
     <value>主硬盘:</value>
   </data>
-  <data name="Processor.Text" xml:space="preserve">
+	<data name="Processor.Text" xml:space="preserve">
     <value>处理器:</value>
   </data>
-  <data name="ProductInfo.Description" xml:space="preserve">
+	<data name="ProductInfo.Description" xml:space="preserve">
     <value>© 2026 xystudio。 保留所有权利。</value>
   </data>
-  <data name="ProductInfo.Header" xml:space="preserve">
+	<data name="ProductInfo.Header" xml:space="preserve">
     <value>Windows 体验指数</value>
   </data>
-  <data name="Refresh" xml:space="preserve">
+	<data name="Refresh" xml:space="preserve">
     <value>刷新</value>
   </data>
-  <data name="RefreshComplete.Text" xml:space="preserve">
+	<data name="RefreshComplete.Text" xml:space="preserve">
     <value>刷新完成！</value>
   </data>
-  <data name="RefreshXAML.Content" xml:space="preserve">
+	<data name="RefreshXAML.Content" xml:space="preserve">
     <value>刷新</value>
   </data>
-  <data name="ReloadAssessment.Content" xml:space="preserve">
+	<data name="ReloadAssessment.Content" xml:space="preserve">
     <value>重新加载评估</value>
   </data>
-  <data name="RerunAssessment.Content" xml:space="preserve">
+	<data name="RerunAssessment.Content" xml:space="preserve">
     <value>重新运行评估</value>
   </data>
-  <data name="RestartLater" xml:space="preserve">
+	<data name="RestartLater" xml:space="preserve">
     <value>稍后</value>
   </data>
-  <data name="RestartNow" xml:space="preserve">
+	<data name="RestartNow" xml:space="preserve">
     <value>立即重启</value>
   </data>
-  <data name="RestartRequiredText" xml:space="preserve">
+	<data name="RestartRequiredText" xml:space="preserve">
     <value>新的语言将在应用重启后生效。</value>
   </data>
-  <data name="RestartRequiredTitle" xml:space="preserve">
+	<data name="RestartRequiredTitle" xml:space="preserve">
     <value>需要重启</value>
   </data>
-  <data name="ScoredItems.Text" xml:space="preserve">
+	<data name="ScoredItems.Text" xml:space="preserve">
     <value>评分的项目</value>
   </data>
-  <data name="SelectFilePlaceholder.PlaceholderText" xml:space="preserve">
+	<data name="SelectFilePlaceholder.PlaceholderText" xml:space="preserve">
     <value>选择一个文件以预览</value>
   </data>
-  <data name="SelectScoreFile.Text" xml:space="preserve">
+	<data name="SelectScoreFile.Text" xml:space="preserve">
     <value>请选择跑分文件：</value>
   </data>
-  <data name="SettingsTitle.Text" xml:space="preserve">
+	<data name="SettingsTitle.Text" xml:space="preserve">
     <value>设置</value>
   </data>
-  <data name="SourceCode.Text" xml:space="preserve">
+	<data name="SourceCode.Text" xml:space="preserve">
     <value>源码</value>
   </data>
-  <data name="SourceCodeHeader.Header" xml:space="preserve">
+	<data name="SourceCodeHeader.Header" xml:space="preserve">
     <value>项目源码</value>
   </data>
-  <data name="SubScore.Text" xml:space="preserve">
+	<data name="SubScore.Text" xml:space="preserve">
     <value>子分数</value>
   </data>
-  <data name="subScoreTip.Text" xml:space="preserve">
+	<data name="subScoreTip.Text" xml:space="preserve">
     <value>由最低子分数决定</value>
   </data>
-  <data name="SubmitBugHeader.Header" xml:space="preserve">
+	<data name="SubmitBugHeader.Header" xml:space="preserve">
     <value>提交 Bug</value>
   </data>
-  <data name="SystemTheme.Content" xml:space="preserve">
+	<data name="SystemTheme.Content" xml:space="preserve">
     <value>使用系统设置</value>
   </data>
-  <data name="Title.Title" xml:space="preserve">
+	<data name="Title.Title" xml:space="preserve">
     <value>XyStudio Benchmark</value>
   </data>
-  <data name="Visualized.Text" xml:space="preserve">
+	<data name="Visualized.Text" xml:space="preserve">
     <value>可视化</value>
   </data>
-  <data name="Sound.Header" xml:space="preserve">
+	<data name="Sound.Header" xml:space="preserve">
     <value>控件音效</value>
   </data>
-  <data name="Sound.Description" xml:space="preserve">
+	<data name="Sound.Description" xml:space="preserve">
     <value>控制应用的交互提示音。</value>
   </data>
-  <data name="SpatialSound.Header" xml:space="preserve">
+	<data name="SpatialSound.Header" xml:space="preserve">
     <value>开启空间音效</value>
   </data>
-  <data name="SpatialSound.Description" xml:space="preserve">
+	<data name="SpatialSound.Description" xml:space="preserve">
     <value>提供更沉浸的体验。</value>
   </data>
-  <data name="Background.Header" xml:space="preserve">
+	<data name="Background.Header" xml:space="preserve">
     <value>背景材质</value>
   </data>
-  <data name="Background.Description" xml:space="preserve">
+	<data name="Background.Description" xml:space="preserve">
     <value>选择要显示的应用背景材质。</value>
   </data>
-  <data name="BackgroundNone.Content" xml:space="preserve">
+	<data name="BackgroundNone.Content" xml:space="preserve">
     <value>无</value>
   </data>
-  <data name="LoadFileErrorTitleCS" xml:space="preserve">
+	<data name="LoadFileErrorTitleCS" xml:space="preserve">
     <value>加载时出现错误</value>
   </data>
-  <data name="Working.Text" xml:space="preserve">
+	<data name="Working.Text" xml:space="preserve">
     <value>正在工作</value>
   </data>
-  <data name="ExportSuccessBarTitle.Title" xml:space="preserve">
+	<data name="ExportSuccessBarTitle.Title" xml:space="preserve">
     <value>导出成功</value>
   </data>
-  <data name="ExportSuccessBarTitle.Message" xml:space="preserve">
+	<data name="ExportSuccessBarTitle.Message" xml:space="preserve">
     <value>导出文件位于: </value>
   </data>
-  <data name="ExportSuccessBarTitleCS" xml:space="preserve">
+	<data name="ExportSuccessBarTitleCS" xml:space="preserve">
     <value>导出文件位于: </value>
   </data>
-  <data name="OpenExportFileButton.Content" xml:space="preserve">
+	<data name="OpenExportFileButton.Content" xml:space="preserve">
     <value>打开</value>
   </data>
-  <data name="ExportFileErrorXAML.Title" xml:space="preserve">
+	<data name="ExportFileErrorXAML.Title" xml:space="preserve">
     <value>导出时遇到错误，请重试</value>
   </data>
-  <data name="WSTExtDesc" xml:space="preserve">
+	<data name="WSTExtDesc" xml:space="preserve">
     <value>Windows 体验指数导出文件</value>
   </data>
-  <data name="HTMLExtDesc" xml:space="preserve">
+	<data name="HTMLExtDesc" xml:space="preserve">
     <value>HTML 文档</value>
   </data>
-  <data name="PrevStep.Content" xml:space="preserve">
+	<data name="PrevStep.Content" xml:space="preserve">
     <value>上一步</value>
   </data>
-  <data name="ExportButton.Content" xml:space="preserve">
+	<data name="ExportButton.Content" xml:space="preserve">
     <value>导出</value>
   </data>
-  <data name="SelectExportFile.Text" xml:space="preserve">
+	<data name="SelectExportFile.Text" xml:space="preserve">
     <value>选择要打包进导出文件的跑分文件：</value>
   </data>
-  <data name="SelectAllOptions.Content" xml:space="preserve">
+	<data name="SelectAllOptions.Content" xml:space="preserve">
     <value>全选</value>
   </data>
-  <data name="NoFileSelected" xml:space="preserve">
+	<data name="NoFileSelected" xml:space="preserve">
     <value>请至少勾选一个跑分文件。</value>
   </data>
-  <data name="ExportWizardTitle" xml:space="preserve">
+	<data name="ExportWizardTitle" xml:space="preserve">
     <value>导出向导</value>
   </data>
-  <data name="ExportWSTTitle.Text" xml:space="preserve">
+	<data name="ExportWSTTitle.Text" xml:space="preserve">
     <value>导出为包</value>
   </data>
-  <data name="ExportWSTDesc.Text" xml:space="preserve">
+	<data name="ExportWSTDesc.Text" xml:space="preserve">
     <value>包可以用作导入跑分文件，比较难阅读。
 注意只会导出高级分析文件，而不会导出原分数。</value>
   </data>
-  <data name="ExportHTMLTitle.Text" xml:space="preserve">
+	<data name="ExportHTMLTitle.Text" xml:space="preserve">
     <value>导出为 HTML</value>
   </data>
-  <data name="ExportHTMLDesc.Text" xml:space="preserve">
+	<data name="ExportHTMLDesc.Text" xml:space="preserve">
     <value>HTML 文件可以很方便的用浏览器查阅或打印。
 但是这样你就不能再次导入此文件。</value>
   </data>
-  <data name="EasyViewCheckbox.Content" xml:space="preserve">
+	<data name="EasyViewCheckbox.Content" xml:space="preserve">
     <value>附带简易分数</value>
   </data>
-  <data name="ImportExport.Text" xml:space="preserve">
+	<data name="ImportExport.Text" xml:space="preserve">
     <value>导入和导出</value>
   </data>
-  <data name="ImportScore.Content" xml:space="preserve">
+	<data name="ImportScore.Content" xml:space="preserve">
     <value>导入跑分</value>
   </data>
-  <data name="ExportScore.Content" xml:space="preserve">
+	<data name="ExportScore.Content" xml:space="preserve">
     <value>导出跑分</value>
   </data>
-  <data name="ExportWarningBarTitle.Title" xml:space="preserve">
+	<data name="ExportWarningBarTitle.Title" xml:space="preserve">
     <value>有部分文件被跳过</value>
   </data>
-  <data name="ImportWizardTitle" xml:space="preserve">
+	<data name="ImportWizardTitle" xml:space="preserve">
     <value>导入向导</value>
   </data>
-  <data name="ImportFileTip.Text" xml:space="preserve">
+	<data name="ImportFileTip.Text" xml:space="preserve">
     <value>选择要导入的 .wst 文件：</value>
   </data>
-  <data name="ImportPathBox.PlaceholderText" xml:space="preserve">
+	<data name="ImportPathBox.PlaceholderText" xml:space="preserve">
     <value>请输入或选择 .wst 文件路径</value>
   </data>
-  <data name="ImportStartButton.Content" xml:space="preserve">
+	<data name="ImportStartButton.Content" xml:space="preserve">
     <value>导入</value>
   </data>
-  <data name="BrowseFileTip" xml:space="preserve">
+	<data name="BrowseFileTip" xml:space="preserve">
     <value>浏览…</value>
   </data>
-  <data name="ImportSuccessBarTitle.Title" xml:space="preserve">
+	<data name="ImportSuccessBarTitle.Title" xml:space="preserve">
     <value>导入成功</value>
   </data>
-  <data name="ImportWarningBarTitle.Title" xml:space="preserve">
+	<data name="ImportWarningBarTitle.Title" xml:space="preserve">
     <value>有文件被跳过</value>
   </data>
-  <data name="ImportErrorBarTitle.Title" xml:space="preserve">
+	<data name="ImportErrorBarTitle.Title" xml:space="preserve">
     <value>导入失败</value>
   </data>
-  <data name="ImportFileNotExist" xml:space="preserve">
+	<data name="ImportFileNotExist" xml:space="preserve">
     <value>文件不存在，请检查路径后重试。</value>
   </data>
-  <data name="ImportFileCorrupted" xml:space="preserve">
+	<data name="ImportFileCorrupted" xml:space="preserve">
     <value>文件已损坏，或不是有效的 .wst 包。</value>
   </data>
-  <data name="ImportPermissionDenied" xml:space="preserve">
+	<data name="ImportPermissionDenied" xml:space="preserve">
     <value>权限不足，无法读取导入文件或写入 Scores 目录。</value>
   </data>
-  <data name="ImportNoFile" xml:space="preserve">
+	<data name="ImportNoFile" xml:space="preserve">
     <value>导入文件里没有任何文件。</value>
   </data>
-  <data name="ImportDuplicateSkipped" xml:space="preserve">
+	<data name="ImportDuplicateSkipped" xml:space="preserve">
     <value>以下文件与已有跑分完全相同，已跳过：</value>
   </data>
-  <data name="ImportDuplicateReason" xml:space="preserve">
+	<data name="ImportDuplicateReason" xml:space="preserve">
     <value>{0}（与 {1} 相同）</value>
   </data>
-  <data name="ExportCard.Header" xml:space="preserve">
+	<data name="ExportCard.Header" xml:space="preserve">
     <value>导入或导出结果</value>
   </data>
-  <data name="ExportCard.Description" xml:space="preserve">
+	<data name="ExportCard.Description" xml:space="preserve">
     <value>可以用于给工程师进行性能分析，或者备份结果。</value>
   </data>
-  <data name="Advanced.Description" xml:space="preserve">
+	<data name="Advanced.Description" xml:space="preserve">
     <value>查看详细信息，用于电脑性能的详细分析。</value>
   </data>
-  <data name="Advanced.Header" xml:space="preserve">
+	<data name="Advanced.Header" xml:space="preserve">
     <value>高级信息</value>
   </data>
-  <data name="ExportWebReportTitle.Text" xml:space="preserve">
+	<data name="ExportWebReportTitle.Text" xml:space="preserve">
     <value>精简版网页</value>
   </data>
-  <data name="ExportWebReportDesc.Text" xml:space="preserve">
+	<data name="ExportWebReportDesc.Text" xml:space="preserve">
     <value>生成适合打印的网页，包含标题、分数表、可视化和源码。
 但是这样你就不能再次导入此文件。</value>
   </data>
-  <data name="WebReportPanelHint" xml:space="preserve">
+	<data name="WebReportPanelHint" xml:space="preserve">
     <value>网页会保存为 .html 并在浏览器中打开，打印排版（A4）已内置。</value>
   </data>
-  <data name="WebReportLaunchFailed" xml:space="preserve">
+	<data name="WebReportLaunchFailed" xml:space="preserve">
     <value>网页已生成，但无法用浏览器打开。</value>
   </data>
-  <data name="WebReportHint" xml:space="preserve">
+	<data name="WebReportHint" xml:space="preserve">
     <value>在浏览器中按 Ctrl+P 打印此页；网页会自动套用打印排版。</value>
   </data>
-  <data name="PrintCard.Header" xml:space="preserve">
+	<data name="PrintCard.Header" xml:space="preserve">
     <value>打印报告</value>
   </data>
-  <data name="PrintCard.Description" xml:space="preserve">
+	<data name="PrintCard.Description" xml:space="preserve">
     <value>按 A4 排版打印：标题、分数表、可视化和源码，预览和打印由系统打印界面负责。</value>
   </data>
-  <data name="PrintButtonText.Text" xml:space="preserve">
+	<data name="PrintButtonText.Text" xml:space="preserve">
     <value>打印</value>
   </data>
-  <data name="PrintButton.AutomationProperties.Name" xml:space="preserve">
+	<data name="PrintButton.AutomationProperties.Name" xml:space="preserve">
     <value>打印跑分报告</value>
   </data>
-  <data name="PrintDialogTitle" xml:space="preserve">
+	<data name="PrintDialogTitle" xml:space="preserve">
     <value>打印报告</value>
   </data>
-  <data name="PrintSelectPrompt" xml:space="preserve">
+	<data name="PrintSelectPrompt" xml:space="preserve">
     <value>选择要打印的跑分文件：</value>
   </data>
-  <data name="PrintConfirm" xml:space="preserve">
+	<data name="PrintConfirm" xml:space="preserve">
     <value>打印</value>
   </data>
-  <data name="PrintPreparing" xml:space="preserve">
+	<data name="PrintPreparing" xml:space="preserve">
     <value>正在排版…</value>
   </data>
-  <data name="PrintNoFile" xml:space="preserve">
+	<data name="PrintNoFile" xml:space="preserve">
     <value>没有可用的跑分文件。</value>
   </data>
-  <data name="PrintFailedTitle" xml:space="preserve">
+	<data name="PrintFailedTitle" xml:space="preserve">
     <value>无法打印</value>
   </data>
-  <data name="PrintTaskName" xml:space="preserve">
+	<data name="PrintTaskName" xml:space="preserve">
     <value>Windows 体验指数报告</value>
   </data>
-  <data name="PrintReportTitle" xml:space="preserve">
+	<data name="PrintReportTitle" xml:space="preserve">
     <value>Windows 体验指数报告</value>
   </data>
-  <data name="PrintReportSubtitle" xml:space="preserve">
+	<data name="PrintReportSubtitle" xml:space="preserve">
     <value>文件：{0}    生成时间：{1}</value>
   </data>
-  <data name="cs_Component" xml:space="preserve">
+	<data name="cs_Component" xml:space="preserve">
     <value>组件</value>
   </data>
-  <data name="cs_ScoredItems" xml:space="preserve">
+	<data name="cs_ScoredItems" xml:space="preserve">
     <value>评分的项目</value>
   </data>
-  <data name="cs_SubScore" xml:space="preserve">
+	<data name="cs_SubScore" xml:space="preserve">
     <value>子分数</value>
   </data>
-  <data name="cs_BaseScore" xml:space="preserve">
+	<data name="cs_BaseScore" xml:space="preserve">
     <value>基本分数</value>
   </data>
-  <data name="cs_subScoreTip" xml:space="preserve">
+	<data name="cs_subScoreTip" xml:space="preserve">
     <value>由最低子分数决定</value>
   </data>
-  <data name="cs_Processor" xml:space="preserve">
+	<data name="cs_Processor" xml:space="preserve">
     <value>处理器:</value>
   </data>
-  <data name="cs_MemoryRAM" xml:space="preserve">
+	<data name="cs_MemoryRAM" xml:space="preserve">
     <value>内存(RAM):</value>
   </data>
-  <data name="cs_Graphics" xml:space="preserve">
+	<data name="cs_Graphics" xml:space="preserve">
     <value>图形:</value>
   </data>
-  <data name="cs_GamingGraphics" xml:space="preserve">
+	<data name="cs_GamingGraphics" xml:space="preserve">
     <value>游戏图形:</value>
   </data>
-  <data name="cs_PrimaryDisk" xml:space="preserve">
+	<data name="cs_PrimaryDisk" xml:space="preserve">
     <value>主硬盘:</value>
   </data>
-  <data name="cs_DiskTransferRate" xml:space="preserve">
+	<data name="cs_DiskTransferRate" xml:space="preserve">
     <value>硬盘数据传输速率</value>
   </data>
-  <data name="cs_CalcPerSecond" xml:space="preserve">
+	<data name="cs_CalcPerSecond" xml:space="preserve">
     <value>每秒计算速度</value>
   </data>
-  <data name="cs_DesktopGraphics" xml:space="preserve">
+	<data name="cs_DesktopGraphics" xml:space="preserve">
     <value>桌面图形性能</value>
   </data>
-  <data name="cs_MemoryOps" xml:space="preserve">
+	<data name="cs_MemoryOps" xml:space="preserve">
     <value>每秒内存运行速度</value>
   </data>
-  <data name="cs_GamingGraphicsDesc" xml:space="preserve">
+	<data name="cs_GamingGraphicsDesc" xml:space="preserve">
     <value>3D 商务和游戏图形性能</value>
   </data>
-  <data name="MissingFormat" xml:space="preserve">
+	<data name="MissingFormat" xml:space="preserve">
     <value>文件 '{0}' 不存在，已跳过</value>
   </data>
-  <data name="FailedFormat" xml:space="preserve">
+	<data name="FailedFormat" xml:space="preserve">
     <value>无法写入 wst包 '{0}': {1}</value>
   </data>
 </root>
